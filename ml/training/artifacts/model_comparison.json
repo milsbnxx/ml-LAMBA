@@ -1,0 +1,332 @@
+{
+  "model_version": "maintenance-risk-baseline-v0.3",
+  "random_state": 42,
+  "sklearn_version": "1.8.0",
+  "python_version": "3.14.3",
+  "train_rows": 72,
+  "validation_rows": 18,
+  "raw_input_rows": {
+    "train": 288,
+    "validation": 72
+  },
+  "input_files": {
+    "train": "/Users/sabinaamilova/Documents/LAMBA/ml/training/baseline/expanded_train.csv",
+    "validation": "/Users/sabinaamilova/Documents/LAMBA/ml/training/baseline/expanded_validation.csv",
+    "feature_schema": "/Users/sabinaamilova/Documents/LAMBA/ml/training/baseline/feature_schema.json"
+  },
+  "feature_count": 16,
+  "excluded_features": {
+    "target_derivation": [],
+    "runtime_unavailable": [],
+    "constant_in_training_split": []
+  },
+  "risk_level_distribution": {
+    "train": {
+      "high": 27,
+      "low": 18,
+      "medium": 27
+    },
+    "validation": {
+      "high": 8,
+      "low": 5,
+      "medium": 5
+    }
+  },
+  "models": [
+    {
+      "model_name": "logistic_regression",
+      "remaining_km_model": "decision_tree_regressor",
+      "metrics": {
+        "risk_accuracy": 0.3333,
+        "risk_macro_f1": 0.3481,
+        "risk_cv_macro_f1_mean": 0.3903,
+        "risk_cv_macro_f1_std": 0.1792,
+        "remaining_km_mae": 2922.56,
+        "remaining_km_rmse": 4330.49,
+        "remaining_km_r2": -0.1342
+      },
+      "validation_prediction_count": 18,
+      "validation_predictions": [
+        {
+          "vehicle_id": 5,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 1562
+        },
+        {
+          "vehicle_id": 6,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 1562
+        },
+        {
+          "vehicle_id": 9,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 12000,
+          "predicted_remaining_km": 5106
+        },
+        {
+          "vehicle_id": 11,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 0,
+          "predicted_remaining_km": 5106
+        },
+        {
+          "vehicle_id": 16,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 0,
+          "predicted_remaining_km": 5106
+        },
+        {
+          "vehicle_id": 20,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 1625
+        },
+        {
+          "vehicle_id": 33,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 1625
+        },
+        {
+          "vehicle_id": 36,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 1625
+        },
+        {
+          "vehicle_id": 37,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12000,
+          "predicted_remaining_km": 1562
+        },
+        {
+          "vehicle_id": 41,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 1562
+        },
+        {
+          "vehicle_id": 51,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 1562
+        },
+        {
+          "vehicle_id": 55,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 1562
+        },
+        {
+          "vehicle_id": 57,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 1625
+        },
+        {
+          "vehicle_id": 61,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 12000,
+          "predicted_remaining_km": 1500
+        },
+        {
+          "vehicle_id": 64,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 0,
+          "predicted_remaining_km": 1625
+        },
+        {
+          "vehicle_id": 82,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 1562
+        },
+        {
+          "vehicle_id": 84,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 1625
+        },
+        {
+          "vehicle_id": 88,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 0,
+          "predicted_remaining_km": 1562
+        }
+      ]
+    },
+    {
+      "model_name": "random_forest",
+      "remaining_km_model": "random_forest_regressor",
+      "metrics": {
+        "risk_accuracy": 0.2778,
+        "risk_macro_f1": 0.2684,
+        "risk_cv_macro_f1_mean": 0.364,
+        "risk_cv_macro_f1_std": 0.1433,
+        "remaining_km_mae": 2853.61,
+        "remaining_km_rmse": 3714.41,
+        "remaining_km_r2": 0.1655
+      },
+      "validation_prediction_count": 18,
+      "validation_predictions": [
+        {
+          "vehicle_id": 5,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 2250
+        },
+        {
+          "vehicle_id": 6,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 2116
+        },
+        {
+          "vehicle_id": 9,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 12000,
+          "predicted_remaining_km": 2577
+        },
+        {
+          "vehicle_id": 11,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 0,
+          "predicted_remaining_km": 2487
+        },
+        {
+          "vehicle_id": 16,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 0,
+          "predicted_remaining_km": 3822
+        },
+        {
+          "vehicle_id": 20,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 3154
+        },
+        {
+          "vehicle_id": 33,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 1384
+        },
+        {
+          "vehicle_id": 36,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 4334
+        },
+        {
+          "vehicle_id": 37,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 12000,
+          "predicted_remaining_km": 7889
+        },
+        {
+          "vehicle_id": 41,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 3620
+        },
+        {
+          "vehicle_id": 51,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 4121
+        },
+        {
+          "vehicle_id": 55,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 2454
+        },
+        {
+          "vehicle_id": 57,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 1424
+        },
+        {
+          "vehicle_id": 61,
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 12000,
+          "predicted_remaining_km": 3621
+        },
+        {
+          "vehicle_id": 64,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 0,
+          "predicted_remaining_km": 2533
+        },
+        {
+          "vehicle_id": 82,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 3000,
+          "predicted_remaining_km": 2228
+        },
+        {
+          "vehicle_id": 84,
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 1000,
+          "predicted_remaining_km": 2216
+        },
+        {
+          "vehicle_id": 88,
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 0,
+          "predicted_remaining_km": 3521
+        }
+      ]
+    }
+  ],
+  "validation_majority_baseline": {
+    "class": "high",
+    "accuracy": 0.4444,
+    "macro_f1": 0.2051
+  },
+  "selected_model": "logistic_regression",
+  "minimum_shippable_macro_f1": 0.39,
+  "selection_rule": "Highest 5-fold grouped risk_cv_macro_f1_mean.",
+  "artifact_path": "ml/training/artifacts/maintenance_risk_model.joblib",
+  "artifact_sha256": "9192d0cb6e730fc26db2d8b51c3ffffc7d8ae368e4e86566c266fe89100cefa9",
+  "sample_inference_path": "ml/training/artifacts/sample_inference.json"
+}

@@ -1,0 +1,56 @@
+{
+  "vehicle_id": 1,
+  "model_version": "maintenance-risk-baseline-v0.3",
+  "predictions": [
+    {
+      "part_category": "general",
+      "part_name": "Vehicle overall",
+      "risk_level": "medium",
+      "risk_score": 55,
+      "remaining_km": 1562,
+      "remaining_days": null,
+      "predicted_next_mileage": 126062,
+      "predicted_next_date": null,
+      "probability": 0.7543,
+      "recommendation": "Schedule a maintenance inspection soon, especially if warning lights, unusual noises, vibration, or reduced performance appear.",
+      "explanation": "There is a medium maintenance risk for this vehicle. The current risk score is 55/100 with 75.4% confidence. Based on mileage, recent service history, and similar vehicle data, the next service is estimated in about 1,562 km. This is guidance for planning maintenance, not a confirmed diagnosis.",
+      "explanation_details": {
+        "explanation_text": "There is a medium maintenance risk for this vehicle. The current risk score is 55/100 with 75.4% confidence. Based on mileage, recent service history, and similar vehicle data, the next service is estimated in about 1,562 km. This is guidance for planning maintenance, not a confirmed diagnosis.",
+        "confidence": "High confidence",
+        "confidence_qualifier": "high",
+        "confidence_score": 0.7543,
+        "factors": [
+          {
+            "name": "km_since_last_service",
+            "value": "4500 km",
+            "impact": "medium",
+            "weight": 0.25,
+            "description": "Distance driven since the latest recorded maintenance event."
+          },
+          {
+            "name": "vehicle_mileage",
+            "value": "124500 km (high)",
+            "impact": "medium",
+            "weight": 0.25,
+            "description": "Current odometer reading and mileage range."
+          },
+          {
+            "name": "nhtsa_model_year_context",
+            "value": "188 complaints; 6.4% severe",
+            "impact": "medium",
+            "weight": 0.25,
+            "description": "Public complaint statistics for similar vehicles; this is context, not proof of a defect in this vehicle."
+          },
+          {
+            "name": "model_probability",
+            "value": "75.4%",
+            "impact": "medium",
+            "weight": 0.25,
+            "description": "Confidence assigned to the medium-risk prediction."
+          }
+        ],
+        "recommended_action": "Schedule a maintenance inspection soon, especially if warning lights, unusual noises, vibration, or reduced performance appear."
+      }
+    }
+  ]
+}

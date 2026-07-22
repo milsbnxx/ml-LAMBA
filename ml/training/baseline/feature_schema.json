@@ -1,0 +1,165 @@
+{
+  "schema_version": "baseline-serving-features-v0.3",
+  "entity": "vehicle",
+  "serving_contract": {
+    "backend_builder": "backend/internal/application/provider/ml_prediction_provider.go",
+    "ml_request_schema": "ml/predictions/schemas.py::PredictionRequestSchema",
+    "online_feature_builder": "ml/predictions/feature_builder.py::build_feature_row",
+    "request_contract": "ml/predictions/prediction_client_contract.json",
+    "verification": "ml/predictions/test_serving_contract.py"
+  },
+  "target": {
+    "name": "maintenance_needed",
+    "type": "binary_integer",
+    "values": {
+      "0": "No immediate maintenance need in the source maintenance baseline.",
+      "1": "Maintenance needed in the source maintenance baseline."
+    },
+    "source": "Parsed from the derived maintenance baseline event description."
+  },
+  "derived_targets": [
+    {
+      "name": "risk_level",
+      "type": "categorical",
+      "values": ["low", "medium", "high"],
+      "source": "Derived from maintenance_needed and maintenance history quality during training only."
+    },
+    {
+      "name": "remaining_km",
+      "type": "integer",
+      "source": "Derived from service age and risk_level during training only."
+    }
+  ],
+  "features": [
+    {
+      "name": "vehicle_age_years",
+      "type": "integer",
+      "source": "vehicle profile",
+      "description": "Current UTC year at inference time minus vehicle production year."
+    },
+    {
+      "name": "mileage_km",
+      "type": "integer",
+      "source": "vehicle profile",
+      "description": "Current vehicle odometer reading sent by backend."
+    },
+    {
+      "name": "mileage_bucket",
+      "type": "categorical",
+      "source": "mileage",
+      "description": "Mileage grouped into low, medium, high, or very_high."
+    },
+    {
+      "name": "brand",
+      "type": "categorical",
+      "source": "vehicle profile",
+      "description": "Vehicle brand sent by backend as vehicle.brand."
+    },
+    {
+      "name": "model",
+      "type": "categorical",
+      "source": "vehicle profile",
+      "description": "Vehicle model sent by backend as vehicle.model."
+    },
+    {
+      "name": "transmission",
+      "type": "categorical",
+      "source": "vehicle profile",
+      "description": "Normalized backend vehicle.transmission: automatic, manual, cvt, or unknown."
+    },
+    {
+      "name": "service_count_source",
+      "type": "integer",
+      "source": "events",
+      "description": "Count of backend events whose type is maintenance or service."
+    },
+    {
+      "name": "km_since_last_maintenance",
+      "type": "integer",
+      "source": "events",
+      "description": "Current mileage minus latest maintenance/service event mileage, or 0 when missing."
+    },
+    {
+      "name": "km_since_last_repair",
+      "type": "integer",
+      "source": "events",
+      "description": "Current mileage minus latest repair event mileage, or 0 when missing."
+    },
+    {
+      "name": "km_since_last_refuel",
+      "type": "integer",
+      "source": "events",
+      "description": "Current mileage minus latest refuel event mileage, or 0 when missing."
+    },
+    {
+      "name": "avg_part_age_km",
+      "type": "number",
+      "source": "parts state",
+      "description": "Average current mileage minus installed-at mileage for tracked parts with known install mileage."
+    },
+    {
+      "name": "avg_km_since_part_service",
+      "type": "number",
+      "source": "parts state",
+      "description": "Average current mileage minus last service mileage for tracked parts with known service mileage."
+    },
+    {
+      "name": "nhtsa_complaint_count",
+      "type": "integer",
+      "source": "NHTSA complaint aggregate",
+      "description": "Complaint count for the same make, model, and model year when the lookup contains a match; otherwise 0."
+    },
+    {
+      "name": "nhtsa_severe_complaint_rate",
+      "type": "number",
+      "source": "NHTSA complaint aggregate",
+      "description": "Share of complaints involving crash, fire, injury, death, or towing when matched; otherwise 0."
+    },
+    {
+      "name": "nhtsa_unique_component_count",
+      "type": "integer",
+      "source": "NHTSA complaint aggregate",
+      "description": "Number of distinct complained-about component descriptions when matched; otherwise 0."
+    },
+    {
+      "name": "nhtsa_median_failure_mileage_km",
+      "type": "integer",
+      "source": "NHTSA complaint aggregate",
+      "description": "Median reported failure mileage converted to kilometers when matched; otherwise 0."
+    }
+  ],
+  "excluded_training_columns": {
+    "target_derivation": [
+      "maintenance_history_quality",
+      "maintenance_history_score"
+    ],
+    "offline_or_not_sent_by_backend": [
+      "body_class",
+      "fuel_type",
+      "maintenance_event_count",
+      "repair_event_count",
+      "repair_cost_total",
+      "refuel_event_count",
+      "fuel_efficiency_km_per_liter",
+      "tracked_part_count"
+    ],
+    "part_row_expansion_only": [
+      "part_id",
+      "part_name",
+      "part_category",
+      "part_source",
+      "part_age_km",
+      "part_age_known",
+      "km_since_part_service",
+      "km_since_part_service_known",
+      "is_core_maintenance_part",
+      "matching_repair_event_count",
+      "matching_repair_cost_total"
+    ]
+  },
+  "split": {
+    "method": "deterministic stratified split by target",
+    "validation_ratio": 0.2,
+    "random_state": 42
+  }
+}

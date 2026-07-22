@@ -1,0 +1,24 @@
+{
+  "model_version": "maintenance-risk-baseline-v0.3",
+  "random_state": 42,
+  "python_version": "3.14.3",
+  "dependencies": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "input_files": {
+    "train": "ml/training/baseline/expanded_train.csv",
+    "validation": "ml/training/baseline/expanded_validation.csv",
+    "feature_schema": "ml/training/baseline/feature_schema.json"
+  },
+  "feature_schema_version": "baseline-serving-features-v0.3",
+  "minimum_shippable_macro_f1": 0.39,
+  "max_risk_class_share": 0.6,
+  "model_families": [
+    "logistic_regression",
+    "random_forest"
+  ],
+  "selection_rule": "Highest 5-fold grouped risk_cv_macro_f1_mean."
+}

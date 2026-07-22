@@ -1,0 +1,207 @@
+{
+  "model_version": "maintenance-risk-baseline-v0.3",
+  "selected_model": "logistic_regression",
+  "artifact_path": "ml/training/artifacts/maintenance_risk_model.joblib",
+  "validation_path": "ml/training/baseline/validation.csv",
+  "validation_rows": 18,
+  "feature_count": 16,
+  "classification": {
+    "labels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "accuracy": 0.3333,
+    "precision_macro": 0.3571,
+    "recall_macro": 0.35,
+    "f1_macro": 0.3481,
+    "confusion_matrix": [
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        2,
+        4,
+        2
+      ]
+    ],
+    "per_class": {
+      "low": {
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1-score": 0.4444444444444444,
+        "support": 5.0
+      },
+      "medium": {
+        "precision": 0.2857142857142857,
+        "recall": 0.4,
+        "f1-score": 0.3333333333333333,
+        "support": 5.0
+      },
+      "high": {
+        "precision": 0.2857142857142857,
+        "recall": 0.25,
+        "f1-score": 0.26666666666666666,
+        "support": 8.0
+      },
+      "accuracy": 0.3333333333333333,
+      "macro avg": {
+        "precision": 0.35714285714285715,
+        "recall": 0.35000000000000003,
+        "f1-score": 0.3481481481481481,
+        "support": 18.0
+      },
+      "weighted avg": {
+        "precision": 0.3452380952380952,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3345679012345679,
+        "support": 18.0
+      }
+    }
+  },
+  "remaining_km_regression": {
+    "mae": 2922.56,
+    "rmse": 4330.49,
+    "r2": -0.1342
+  },
+  "validation_prediction_count": 18,
+  "validation_predictions": [
+    {
+      "vehicle_id": 5,
+      "actual_risk_level": "high",
+      "predicted_risk_level": "high",
+      "actual_remaining_km": 1000,
+      "predicted_remaining_km": 1562
+    },
+    {
+      "vehicle_id": 6,
+      "actual_risk_level": "medium",
+      "predicted_risk_level": "high",
+      "actual_remaining_km": 3000,
+      "predicted_remaining_km": 1562
+    },
+    {
+      "vehicle_id": 9,
+      "actual_risk_level": "low",
+      "predicted_risk_level": "medium",
+      "actual_remaining_km": 12000,
+      "predicted_remaining_km": 5106
+    },
+    {
+      "vehicle_id": 11,
+      "actual_risk_level": "high",
+      "predicted_risk_level": "medium",
+      "actual_remaining_km": 0,
+      "predicted_remaining_km": 5106
+    },
+    {
+      "vehicle_id": 16,
+      "actual_risk_level": "high",
+      "predicted_risk_level": "medium",
+      "actual_remaining_km": 0,
+      "predicted_remaining_km": 5106
+    },
+    {
+      "vehicle_id": 20,
+      "actual_risk_level": "high",
+      "predicted_risk_level": "high",
+      "actual_remaining_km": 1000,
+      "predicted_remaining_km": 1625
+    },
+    {
+      "vehicle_id": 33,
+      "actual_risk_level": "medium",
+      "predicted_risk_level": "high",
+      "actual_remaining_km": 3000,
+      "predicted_remaining_km": 1625
+    },
+    {
+      "vehicle_id": 36,
+      "actual_risk_level": "low",
+      "predicted_risk_level": "low",
+      "actual_remaining_km": 3000,
+      "predicted_remaining_km": 1625
+    },
+    {
+      "vehicle_id": 37,
+      "actual_risk_level": "low",
+      "predicted_risk_level": "low",
+      "actual_remaining_km": 12000,
+      "predicted_remaining_km": 1562
+    },
+    {
+      "vehicle_id": 41,
+      "actual_risk_level": "high",
+      "predicted_risk_level": "medium",
+      "actual_remaining_km": 1000,
+      "predicted_remaining_km": 1562
+    },
+    {
+      "vehicle_id": 51,
+      "actual_risk_level": "high",
+      "predicted_risk_level": "low",
+      "actual_remaining_km": 1000,
+      "predicted_remaining_km": 1562
+    },
+    {
+      "vehicle_id": 55,
+      "actual_risk_level": "low",
+      "predicted_risk_level": "high",
+      "actual_remaining_km": 3000,
+      "predicted_remaining_km": 1562
+    },
+    {
+      "vehicle_id": 57,
+      "actual_risk_level": "medium",
+      "predicted_risk_level": "high",
+      "actual_remaining_km": 3000,
+      "predicted_remaining_km": 1625
+    },
+    {
+      "vehicle_id": 61,
+      "actual_risk_level": "low",
+      "predicted_risk_level": "high",
+      "actual_remaining_km": 12000,
+      "predicted_remaining_km": 1500
+    },
+    {
+      "vehicle_id": 64,
+      "actual_risk_level": "high",
+      "predicted_risk_level": "low",
+      "actual_remaining_km": 0,
+      "predicted_remaining_km": 1625
+    },
+    {
+      "vehicle_id": 82,
+      "actual_risk_level": "medium",
+      "predicted_risk_level": "medium",
+      "actual_remaining_km": 3000,
+      "predicted_remaining_km": 1562
+    },
+    {
+      "vehicle_id": 84,
+      "actual_risk_level": "high",
+      "predicted_risk_level": "medium",
+      "actual_remaining_km": 1000,
+      "predicted_remaining_km": 1625
+    },
+    {
+      "vehicle_id": 88,
+      "actual_risk_level": "medium",
+      "predicted_risk_level": "medium",
+      "actual_remaining_km": 0,
+      "predicted_remaining_km": 1562
+    }
+  ],
+  "notes": [
+    "Evaluation contains 18 vehicle groups.",
+    "Metrics are generated from the persisted model artifact, not from retraining."
+  ]
+}

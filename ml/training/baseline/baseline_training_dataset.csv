@@ -1,0 +1,91 @@
+vehicle_id,maintenance_needed,vehicle_age_years,mileage_km,mileage_bucket,brand,model,body_class,fuel_type,transmission,maintenance_event_count,service_count_source,maintenance_history_quality,maintenance_history_score,km_since_last_maintenance,repair_event_count,km_since_last_repair,repair_cost_total,refuel_event_count,km_since_last_refuel,fuel_efficiency_km_per_liter,tracked_part_count,avg_part_age_km,avg_km_since_part_service,nhtsa_complaint_count,nhtsa_severe_complaint_rate,nhtsa_unique_component_count,nhtsa_median_failure_mileage_km
+1,1,10,85733,medium,Toyota,Camry,Sedan/Saloon,Gasoline,cvt,1,9,good,2,0,1,0,0.0,1,500,11.56,4,33333.33,0.0,17,0.2353,11,213066
+2,1,9,71128,medium,Toyota,Camry,Sedan/Saloon,Gasoline,cvt,1,6,poor,0,0,1,0,0.0,1,500,16.39,4,33333.33,0.0,18,0.1111,10,394290
+3,1,8,64195,medium,Toyota,Camry,Sedan/Saloon,Gasoline,cvt,1,3,good,2,0,1,0,0.0,1,500,11.61,4,33333.33,0.0,188,0.0638,27,164153
+4,1,9,51152,low,Toyota,Corolla,Sedan/Saloon,Gasoline,cvt,1,8,poor,0,0,1,0,0.0,1,500,16.34,4,30384.0,0.0,28,0.2857,15,89845
+5,1,8,80856,medium,Toyota,Corolla,Sedan/Saloon,Gasoline,cvt,1,4,poor,0,0,1,0,0.0,1,500,10.07,4,33333.33,0.0,16,0.0625,11,138001
+6,1,7,63280,medium,Toyota,Corolla,Sedan/Saloon,Gasoline,cvt,1,6,average,1,0,1,0,0.0,1,500,10.74,4,33333.33,0.0,62,0.2258,18,92452
+7,1,8,71423,medium,Toyota,RAV4,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,6,poor,0,0,1,0,0.0,1,500,13.86,4,33333.33,0.0,80,0.175,16,89589
+8,1,7,193121,very_high,Toyota,RAV4,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,8,good,2,143164,1,0,0.0,1,143664,17.04,4,81054.67,107373.0,181,0.0773,29,99779
+9,0,6,141901,high,Toyota,RAV4,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,3,poor,0,0,1,0,0.0,1,500,11.28,4,33333.33,0.0,120,0.025,23,140013
+10,1,8,149954,high,Honda,Civic,Sedan/Saloon,Gasoline,cvt,1,4,good,2,0,1,0,0.0,1,500,19.83,4,33333.33,0.0,197,0.0305,15,117482
+11,1,7,138403,high,Honda,Civic,Coupe,Gasoline,cvt,1,2,poor,0,105201,1,0,0.0,1,105701,11.91,4,68400.33,78900.75,121,0.0165,23,94748
+12,0,6,66067,medium,Honda,Civic,Sedan/Saloon,Gasoline,cvt,1,10,good,2,0,1,19396,0.0,1,500,14.05,4,33333.33,4849.0,80,0.025,21,93342
+13,1,9,130759,high,Honda,Accord,Sedan/Saloon,Gasoline,manual,1,9,average,1,0,1,0,0.0,1,500,12.11,4,33333.33,0.0,157,0.0573,25,225308
+14,0,8,107864,high,Honda,Accord,Sedan/Saloon,Gasoline,cvt,1,6,average,1,0,1,0,0.0,1,500,19.54,4,33333.33,0.0,879,0.0273,40,172840
+15,1,7,129292,high,Honda,Accord,Sedan/Saloon,Gasoline,cvt,1,3,poor,0,0,1,0,0.0,1,500,16.37,4,33333.33,0.0,370,0.0811,29,148132
+16,1,8,120700,high,Honda,CR-V,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,1,poor,0,45383,1,0,0.0,1,45883,12.78,4,48461.0,34037.25,581,0.0327,39,121988
+17,1,7,62035,medium,Honda,CR-V,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,8,poor,0,0,1,0,0.0,1,500,17.35,4,33333.33,0.0,318,0.0723,35,94951
+18,1,6,101551,high,Honda,CR-V,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,3,good,2,0,1,0,0.0,1,500,18.15,4,33333.33,0.0,150,0.0267,24,99779
+19,1,9,76781,medium,Ford,Escape,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,10,poor,0,0,1,0,0.0,1,500,11.69,4,33333.33,0.0,964,0.0788,38,140013
+20,1,8,61001,medium,Ford,Escape,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,9,poor,0,0,1,0,0.0,1,500,17.07,4,33333.33,0.0,816,0.0748,39,141300
+21,1,7,138062,high,Ford,Escape,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,1,good,2,0,1,57595,0.0,1,500,16.36,4,33333.33,14398.75,324,0.0741,28,134380
+22,0,8,50978,low,Ford,Explorer,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,5,good,2,0,1,0,0.0,1,500,11.71,4,30326.0,0.0,292,0.0822,28,125529
+23,1,7,77026,medium,Ford,Explorer,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,10,poor,0,0,1,0,0.0,1,500,16.1,4,33333.33,0.0,135,0.0667,21,111849
+24,1,6,45688,low,Ford,Explorer,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,9,poor,0,0,1,0,0.0,1,500,18.04,4,28562.67,0.0,568,0.0581,44,118287
+25,0,9,78209,medium,Ford,Mustang,Convertible/Cabriolet,Gasoline,manual,1,3,average,1,0,1,0,0.0,1,500,14.3,4,33333.33,0.0,54,0.037,15,114263
+26,1,8,122153,high,Ford,Mustang,Coupe,Gasoline,manual,1,1,good,2,0,1,0,0.0,1,500,11.05,4,33333.33,0.0,69,0.087,16,105924
+27,0,7,49535,low,Ford,Mustang,Coupe,Gasoline,manual,1,5,good,2,0,1,0,0.0,1,500,18.5,4,29845.0,0.0,60,0.0333,13,80312
+28,1,8,45925,low,Chevrolet,Equinox,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,8,poor,0,0,1,0,0.0,1,500,14.2,4,28641.67,0.0,114,0.114,20,215652
+29,1,7,134871,high,Chevrolet,Equinox,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,4,good,2,0,1,0,0.0,1,500,18.28,4,33333.33,0.0,93,0.0968,18,125851
+30,0,6,51261,low,Chevrolet,Equinox,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,4,average,1,1152,1,0,0.0,1,1652,14.01,4,30804.33,864.0,169,0.1124,32,115873
+31,1,9,68697,medium,Chevrolet,Malibu,Sedan/Saloon,Gasoline,unknown,1,7,poor,0,0,1,0,0.0,1,500,14.4,4,33333.33,0.0,109,0.055,17,128748
+32,1,8,60898,medium,Chevrolet,Malibu,Sedan/Saloon,Gasoline,unknown,1,9,average,1,0,1,0,0.0,1,500,14.68,4,33333.33,0.0,168,0.0952,33,198068
+33,1,7,65788,medium,Chevrolet,Malibu,Sedan/Saloon,Gasoline,unknown,1,8,average,1,0,1,0,0.0,1,500,19.15,4,33333.33,0.0,83,0.1084,13,124286
+34,0,8,74852,medium,Chevrolet,Traverse,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,5,poor,0,0,1,18935,0.0,1,500,15.29,4,33333.33,4733.75,183,0.0273,24,135185
+35,1,7,126785,high,Chevrolet,Traverse,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,3,poor,0,0,1,0,0.0,1,500,15.44,4,33333.33,0.0,184,0.038,21,141622
+36,0,6,79405,medium,Chevrolet,Traverse,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,8,poor,0,0,1,44643,0.0,1,500,10.15,4,33333.33,11160.75,125,0.016,20,137760
+37,0,9,95175,medium,Nissan,Rogue,Crossover Utility Vehicle [CUV],Gasoline,cvt,1,4,good,2,0,1,0,0.0,1,500,14.25,4,33333.33,0.0,89,0.1461,22,175418
+38,0,8,40331,low,Nissan,Rogue,Crossover Utility Vehicle [CUV],Gasoline,cvt,1,6,good,2,0,1,0,0.0,1,500,19.5,4,26777.0,0.0,110,0.0909,24,105412
+39,0,7,116506,high,Nissan,Rogue,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,5,good,2,0,1,0,0.0,1,500,14.91,4,33333.33,0.0,61,0.0492,18,165762
+40,1,8,40411,low,Nissan,Altima,Sedan/Saloon,Gasoline,cvt,1,2,good,2,0,1,0,0.0,1,500,19.57,4,26803.67,0.0,34,0.0,13,0
+41,1,7,143722,high,Nissan,Altima,Sedan/Saloon,Gasoline,cvt,1,6,poor,0,0,1,0,0.0,1,500,17.27,4,33333.33,0.0,93,0.1505,18,167372
+42,1,6,53660,low,Nissan,Altima,Sedan/Saloon,Gasoline,cvt,1,8,poor,0,0,1,0,0.0,1,500,18.77,4,31220.0,0.0,76,0.1316,23,96561
+43,1,9,208570,very_high,Nissan,Sentra,Sedan/Saloon,Gasoline,manual,1,10,poor,0,85204,1,0,0.0,1,85704,13.9,4,61734.67,63903.0,42,0.2143,14,148060
+44,1,8,107826,high,Nissan,Sentra,Sedan/Saloon,Gasoline,manual,1,8,average,1,38204,1,0,0.0,1,38704,13.36,4,46068.0,28653.0,31,0.1935,13,144841
+45,0,7,55600,low,Nissan,Sentra,Sedan/Saloon,Gasoline,manual,1,7,average,1,0,1,0,0.0,1,500,17.59,4,31866.67,0.0,37,0.0541,12,196456
+46,1,10,145079,high,Hyundai,Sonata,Sedan/Saloon,Gasoline,manual,1,2,average,1,0,1,0,0.0,1,500,14.34,4,33333.33,0.0,193,0.0829,19,231746
+47,1,9,45427,low,Hyundai,Sonata,Sedan/Saloon,Gasoline,automatic,1,9,average,1,0,1,0,0.0,1,500,15.66,4,28475.67,0.0,185,0.0757,19,152888
+48,1,8,46685,low,Hyundai,Sonata,Sedan/Saloon,Gasoline,manual,1,2,poor,0,0,1,0,0.0,1,500,10.66,4,28895.0,0.0,164,0.0854,23,139691
+49,1,8,190617,very_high,Hyundai,Elantra,Sedan/Saloon,Gasoline,manual,1,6,good,2,79022,1,0,0.0,1,79522,18.33,4,59674.0,59266.5,75,0.08,12,138468
+50,0,7,54099,low,Hyundai,Elantra,Sedan/Saloon,Gasoline,manual,1,7,good,2,0,1,0,0.0,1,500,13.53,4,31366.33,0.0,91,0.1319,12,212746
+51,1,6,94775,medium,Hyundai,Elantra,Sedan/Saloon,Gasoline,manual,1,4,poor,0,0,1,16680,0.0,1,500,19.49,4,33333.33,4170.0,100,0.09,21,144373
+52,1,9,59174,low,Hyundai,Tucson,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,manual,1,10,average,1,0,1,0,0.0,1,500,19.55,4,33058.0,0.0,227,0.0617,18,148221
+53,0,8,134211,high,Hyundai,Tucson,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,manual,1,7,average,1,0,1,132602,0.0,1,500,13.12,4,33333.33,33150.5,131,0.0763,17,151278
+54,1,7,97225,medium,Hyundai,Tucson,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,5,poor,0,55175,1,0,0.0,1,55675,15.98,4,51725.0,41381.25,126,0.1667,22,83686
+55,0,8,160934,very_high,Kia,Sportage,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,1,good,2,82753,1,0,0.0,1,83253,13.98,4,60917.67,62064.75,63,0.127,11,164958
+56,1,7,52922,low,Kia,Sportage,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,3,poor,0,0,1,0,0.0,1,500,14.1,4,30974.0,0.0,33,0.0909,12,119091
+57,1,6,67696,medium,Kia,Sportage,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,8,average,1,0,1,0,0.0,1,500,12.03,4,33333.33,0.0,92,0.1304,18,124724
+58,1,9,60225,medium,Kia,Optima,Sedan/Saloon,Gasoline,automatic,1,4,poor,0,0,1,0,0.0,1,500,15.12,4,33333.33,0.0,86,0.0233,14,157716
+59,0,8,53585,low,Kia,Optima,Sedan/Saloon,Gasoline,automatic,1,2,average,1,0,1,53263,0.0,1,500,11.86,4,31195.0,13315.75,77,0.0909,15,168176
+60,1,7,60806,medium,Kia,Optima,Sedan/Saloon,Gasoline,manual,1,8,poor,0,0,1,0,0.0,1,500,17.33,4,33333.33,0.0,104,0.0962,19,153947
+61,0,8,50950,low,Kia,Sorento,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,4,good,2,0,1,0,0.0,1,500,19.26,4,30316.67,0.0,91,0.1648,20,143232
+62,1,7,136246,high,Kia,Sorento,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,4,poor,0,0,1,0,0.0,1,500,17.5,4,33333.33,0.0,173,0.0578,24,158520
+63,1,6,132715,high,Kia,Sorento,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,4,good,2,0,1,0,0.0,1,500,17.7,4,33333.33,0.0,97,0.1649,15,185074
+64,1,9,83080,medium,Volkswagen,Jetta,Sedan/Saloon,Gasoline,manual,1,9,poor,0,0,1,82959,0.0,1,500,13.2,4,33333.33,20739.75,33,0.1818,15,152083
+65,1,8,30514,low,Volkswagen,Jetta,Sedan/Saloon,Gasoline,manual,1,6,good,2,0,1,0,0.0,1,500,14.34,4,23504.67,0.0,11,0.0,6,0
+66,1,7,50105,low,Volkswagen,Jetta,Sedan/Saloon,Gasoline,manual,1,4,poor,0,0,1,0,0.0,1,500,12.37,4,30035.0,0.0,97,0.134,24,140818
+67,1,8,69012,medium,Volkswagen,Tiguan,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,10,poor,0,0,1,0,0.0,1,500,10.1,4,33333.33,0.0,45,0.0,16,96561
+68,1,7,73096,medium,Volkswagen,Tiguan,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,9,average,1,0,1,0,0.0,1,500,10.83,4,33333.33,0.0,65,0.0308,19,119257
+69,1,6,55941,low,Volkswagen,Tiguan,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,9,poor,0,0,1,0,0.0,1,500,14.54,4,31980.33,0.0,40,0.025,12,88514
+70,0,10,93995,medium,Volkswagen,Passat,Sedan/Saloon,Gasoline,automatic,1,1,average,1,0,1,0,0.0,1,500,18.66,4,33333.33,0.0,19,0.0,10,133576
+71,1,9,133401,high,Volkswagen,Passat,Sedan/Saloon,Gasoline,automatic,1,8,poor,0,0,1,0,0.0,1,500,13.51,4,33333.33,0.0,15,0.0,10,571317
+72,1,8,60746,medium,Volkswagen,Passat,Sedan/Saloon,Gasoline,manual,1,6,poor,0,0,1,0,0.0,1,500,16.48,4,33333.33,0.0,14,0.1429,9,165762
+73,0,10,70818,medium,Mazda,CX-5,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,4,good,2,0,1,0,0.0,1,500,17.57,4,33333.33,0.0,60,0.3,18,209215
+74,1,9,89565,medium,Mazda,CX-5,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,3,poor,0,0,1,0,0.0,1,500,15.44,4,33333.33,0.0,32,0.0,11,104608
+75,1,8,103962,high,Mazda,CX-5,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,9,good,2,17336,1,0,0.0,1,17836,16.56,4,39112.0,13002.0,110,0.0364,16,94951
+76,1,9,193121,very_high,Mazda,CX-9,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,10,average,1,150502,1,0,0.0,1,151002,14.24,4,83500.67,112876.5,10,0.0,6,0
+77,0,8,36429,low,Mazda,CX-9,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,7,good,2,0,1,0,0.0,1,500,14.29,4,25476.33,0.0,29,0.0345,11,0
+78,0,7,199558,very_high,Mazda,CX-9,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,automatic,1,5,good,2,66130,1,0,0.0,1,66630,19.12,4,55376.67,49597.5,12,0.0,7,90444
+79,1,8,109720,high,Mazda,CX-3,Wagon,Gasoline,automatic,1,10,average,1,0,1,0,0.0,1,500,13.42,4,33333.33,0.0,2,0.0,2,0
+80,1,7,115570,high,Mazda,CX-3,Wagon,Gasoline,automatic,1,5,good,2,0,1,0,0.0,1,500,14.66,4,33333.33,0.0,1,0.0,1,0
+81,1,6,123359,high,Mazda,CX-3,Wagon,Gasoline,automatic,1,8,good,2,0,1,0,0.0,1,500,19.88,4,33333.33,0.0,0,0.0,0,0
+82,1,8,77846,medium,Subaru,Outback,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,7,good,2,0,1,0,0.0,1,500,16.41,4,33333.33,0.0,80,0.1125,24,86100
+83,1,7,72138,medium,Subaru,Outback,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,4,poor,0,0,1,0,0.0,1,500,14.09,4,33333.33,0.0,77,0.0909,20,139916
+84,1,6,109908,high,Subaru,Outback,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,8,poor,0,0,1,0,0.0,1,500,17.85,4,33333.33,0.0,52,0.2115,18,91250
+85,1,9,97870,medium,Subaru,Forester,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,2,average,1,0,1,12324,0.0,1,500,10.96,4,33333.33,3081.0,87,0.046,22,140997
+86,0,8,53378,low,Subaru,Forester,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,5,average,1,0,1,0,0.0,1,500,15.92,4,31126.0,0.0,67,0.0746,18,164153
+87,1,7,119314,high,Subaru,Forester,Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV],Gasoline,cvt,1,2,average,1,0,1,0,0.0,1,500,13.67,4,33333.33,0.0,65,0.1538,22,140263
+88,1,8,117296,high,Subaru,Impreza,Hatchback/Liftback/Notchback,Gasoline,manual,1,3,good,2,0,1,51313,0.0,1,500,18.29,4,33333.33,12828.25,7,0.1429,3,170590
+89,1,7,67024,medium,Subaru,Impreza,Hatchback/Liftback/Notchback,Gasoline,manual,1,8,poor,0,0,1,0,0.0,1,500,11.98,4,33333.33,0.0,24,0.0,12,234749
+90,1,6,73331,medium,Subaru,Impreza,Hatchback/Liftback/Notchback,Gasoline,manual,1,10,good,2,0,1,0,0.0,1,500,17.98,4,33333.33,0.0,13,0.2308,8,0

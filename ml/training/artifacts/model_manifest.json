@@ -1,0 +1,12 @@
+{
+  "model_version": "maintenance-risk-baseline-v0.3",
+  "artifact": "ml/training/artifacts/maintenance_risk_model.joblib",
+  "artifact_sha256": "9192d0cb6e730fc26db2d8b51c3ffffc7d8ae368e4e86566c266fe89100cefa9",
+  "feature_schema": "ml/training/baseline/feature_schema.json",
+  "feature_schema_version": "baseline-serving-features-v0.3",
+  "training_config": "ml/training/artifacts/training_config.json",
+  "comparison_report": "ml/training/artifacts/model_comparison.json",
+  "sample_inference": "ml/training/artifacts/sample_inference.json",
+  "serving_contract": "ml/predictions/prediction_client_contract.json",
+  "production_reference": "Use this model_version in ML service health/deployment docs and backend stored prediction model_version."
+}

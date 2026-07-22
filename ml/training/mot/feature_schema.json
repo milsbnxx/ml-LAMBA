@@ -1,0 +1,72 @@
+{
+  "schema_version": "dvsa-mot-training-features-v0.1",
+  "entity": "vehicle_mot_observation",
+  "target": {
+    "name": "risk_level",
+    "type": "categorical",
+    "values": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "The next chronological MOT result and its defects."
+  },
+  "features": [
+    {
+      "name": "make"
+    },
+    {
+      "name": "model"
+    },
+    {
+      "name": "fuel_type"
+    },
+    {
+      "name": "engine_size_cc"
+    },
+    {
+      "name": "vehicle_age_years"
+    },
+    {
+      "name": "mileage_km"
+    },
+    {
+      "name": "days_since_previous_mot"
+    },
+    {
+      "name": "km_since_previous_mot"
+    },
+    {
+      "name": "annual_mileage_km"
+    },
+    {
+      "name": "previous_mot_passed"
+    },
+    {
+      "name": "previous_advisory_count"
+    },
+    {
+      "name": "previous_minor_count"
+    },
+    {
+      "name": "previous_major_count"
+    },
+    {
+      "name": "previous_dangerous_count"
+    },
+    {
+      "name": "previous_defect_count"
+    },
+    {
+      "name": "repeated_defect_count"
+    }
+  ],
+  "split": {
+    "method": "deterministic vehicle-grouped hash split",
+    "ratios": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    }
+  }
+}

@@ -1,0 +1,361 @@
+id,vehicle_id,name,category,installed_at_mileage_km,last_service_mileage_km,source,source_id
+1,1,Engine oil,fluids,75733,85733,Kaggle vehicle-maintenance-data (normalized),1
+2,1,Brake pads,brakes,55733,85733,Kaggle vehicle-maintenance-data (normalized),Good
+3,1,Timing belt,engine,25733,85733,Kaggle vehicle-maintenance-data (normalized),Good
+4,1,Structure,reported component,,85733,NHTSA complaints/recalls API,11742939
+5,2,Engine oil,fluids,61128,71128,Kaggle vehicle-maintenance-data (normalized),2
+6,2,Brake pads,brakes,41128,71128,Kaggle vehicle-maintenance-data (normalized),New
+7,2,Timing belt,engine,11128,71128,Kaggle vehicle-maintenance-data (normalized),Poor
+8,2,Electrical System,reported component,,71128,NHTSA complaints/recalls API,11742289
+9,3,Engine oil,fluids,54195,64195,Kaggle vehicle-maintenance-data (normalized),3
+10,3,Brake pads,brakes,34195,64195,Kaggle vehicle-maintenance-data (normalized),New
+11,3,Timing belt,engine,4195,64195,Kaggle vehicle-maintenance-data (normalized),Good
+12,3,Power Train,reported component,,64195,NHTSA complaints/recalls API,11747211
+13,4,Engine oil,fluids,41152,51152,Kaggle vehicle-maintenance-data (normalized),4
+14,4,Brake pads,brakes,21152,51152,Kaggle vehicle-maintenance-data (normalized),Good
+15,4,Timing belt,engine,0,51152,Kaggle vehicle-maintenance-data (normalized),Poor
+16,4,Air Bags,reported component,,51152,NHTSA complaints/recalls API,11743993
+17,5,Engine oil,fluids,70856,80856,Kaggle vehicle-maintenance-data (normalized),5
+18,5,Brake pads,brakes,50856,80856,Kaggle vehicle-maintenance-data (normalized),Worn Out
+19,5,Timing belt,engine,20856,80856,Kaggle vehicle-maintenance-data (normalized),Poor
+20,5,Power Train,reported component,,80856,NHTSA complaints/recalls API,11741358
+21,6,Engine oil,fluids,53280,63280,Kaggle vehicle-maintenance-data (normalized),6
+22,6,Brake pads,brakes,33280,63280,Kaggle vehicle-maintenance-data (normalized),Good
+23,6,Timing belt,engine,3280,63280,Kaggle vehicle-maintenance-data (normalized),Average
+24,6,Electrical System,reported component,,63280,NHTSA complaints/recalls API,11744710
+25,7,Engine oil,fluids,61423,71423,Kaggle vehicle-maintenance-data (normalized),7
+26,7,Brake pads,brakes,41423,71423,Kaggle vehicle-maintenance-data (normalized),Worn Out
+27,7,Timing belt,engine,11423,71423,Kaggle vehicle-maintenance-data (normalized),Poor
+28,7,Structure,reported component,,71423,NHTSA complaints/recalls API,11746910
+29,8,Engine oil,fluids,39957,49957,Kaggle vehicle-maintenance-data (normalized),8
+30,8,Brake pads,brakes,163121,49957,Kaggle vehicle-maintenance-data (normalized),New
+31,8,Timing belt,engine,133121,49957,Kaggle vehicle-maintenance-data (normalized),Good
+32,8,Power Train,reported component,,193121,NHTSA complaints/recalls API,11747648
+33,9,Engine oil,fluids,131901,141901,Kaggle vehicle-maintenance-data (normalized),9
+34,9,Brake pads,brakes,111901,141901,Kaggle vehicle-maintenance-data (normalized),Good
+35,9,Timing belt,engine,81901,141901,Kaggle vehicle-maintenance-data (normalized),Poor
+36,9,Latches/Locks/Linkages,reported component,,141901,NHTSA complaints/recalls API,11745836
+37,10,Engine oil,fluids,139954,149954,Kaggle vehicle-maintenance-data (normalized),10
+38,10,Brake pads,brakes,119954,149954,Kaggle vehicle-maintenance-data (normalized),Good
+39,10,Timing belt,engine,89954,149954,Kaggle vehicle-maintenance-data (normalized),Good
+40,10,Steering,reported component,,149954,NHTSA complaints/recalls API,11678465
+41,11,Engine oil,fluids,23202,33202,Kaggle vehicle-maintenance-data (normalized),11
+42,11,Brake pads,brakes,108403,33202,Kaggle vehicle-maintenance-data (normalized),Worn Out
+43,11,Timing belt,engine,78403,33202,Kaggle vehicle-maintenance-data (normalized),Poor
+44,11,Unknown Or Other,reported component,,138403,NHTSA complaints/recalls API,11675912
+45,12,Engine oil,fluids,56067,66067,Kaggle vehicle-maintenance-data (normalized),12
+46,12,Brake pads,brakes,36067,66067,Kaggle vehicle-maintenance-data (normalized),New
+47,12,Timing belt,engine,6067,66067,Kaggle vehicle-maintenance-data (normalized),Good
+48,12,Power Train,reported component,,46671,NHTSA complaints/recalls API,11743792
+49,13,Engine oil,fluids,120759,130759,Kaggle vehicle-maintenance-data (normalized),13
+50,13,Brake pads,brakes,100759,130759,Kaggle vehicle-maintenance-data (normalized),Worn Out
+51,13,Timing belt,engine,70759,130759,Kaggle vehicle-maintenance-data (normalized),Average
+52,13,Electrical System,reported component,,130759,NHTSA complaints/recalls API,11747745
+53,14,Engine oil,fluids,97864,107864,Kaggle vehicle-maintenance-data (normalized),14
+54,14,Brake pads,brakes,77864,107864,Kaggle vehicle-maintenance-data (normalized),Good
+55,14,Timing belt,engine,47864,107864,Kaggle vehicle-maintenance-data (normalized),Average
+56,14,Unknown Or Other,reported component,,107864,NHTSA complaints/recalls API,11747577
+57,15,Engine oil,fluids,119292,129292,Kaggle vehicle-maintenance-data (normalized),15
+58,15,Brake pads,brakes,99292,129292,Kaggle vehicle-maintenance-data (normalized),New
+59,15,Timing belt,engine,69292,129292,Kaggle vehicle-maintenance-data (normalized),Poor
+60,15,Electrical System,reported component,,129292,NHTSA complaints/recalls API,11747586
+61,16,Engine oil,fluids,65317,75317,Kaggle vehicle-maintenance-data (normalized),16
+62,16,Brake pads,brakes,90700,75317,Kaggle vehicle-maintenance-data (normalized),New
+63,16,Timing belt,engine,60700,75317,Kaggle vehicle-maintenance-data (normalized),Poor
+64,16,Steering,reported component,,120700,NHTSA complaints/recalls API,11747589
+65,17,Engine oil,fluids,52035,62035,Kaggle vehicle-maintenance-data (normalized),17
+66,17,Brake pads,brakes,32035,62035,Kaggle vehicle-maintenance-data (normalized),Good
+67,17,Timing belt,engine,2035,62035,Kaggle vehicle-maintenance-data (normalized),Poor
+68,17,Steering,reported component,,62035,NHTSA complaints/recalls API,11747830
+69,18,Engine oil,fluids,91551,101551,Kaggle vehicle-maintenance-data (normalized),18
+70,18,Brake pads,brakes,71551,101551,Kaggle vehicle-maintenance-data (normalized),Good
+71,18,Timing belt,engine,41551,101551,Kaggle vehicle-maintenance-data (normalized),Good
+72,18,Unknown Or Other,reported component,,101551,NHTSA complaints/recalls API,11747242
+73,19,Engine oil,fluids,66781,76781,Kaggle vehicle-maintenance-data (normalized),19
+74,19,Brake pads,brakes,46781,76781,Kaggle vehicle-maintenance-data (normalized),Worn Out
+75,19,Timing belt,engine,16781,76781,Kaggle vehicle-maintenance-data (normalized),Poor
+76,19,Engine,reported component,,76781,NHTSA complaints/recalls API,11747607
+77,20,Engine oil,fluids,51001,61001,Kaggle vehicle-maintenance-data (normalized),20
+78,20,Brake pads,brakes,31001,61001,Kaggle vehicle-maintenance-data (normalized),Good
+79,20,Timing belt,engine,1001,61001,Kaggle vehicle-maintenance-data (normalized),Poor
+80,20,Power Train,reported component,,61001,NHTSA complaints/recalls API,11747737
+81,21,Engine oil,fluids,128062,138062,Kaggle vehicle-maintenance-data (normalized),21
+82,21,Brake pads,brakes,108062,138062,Kaggle vehicle-maintenance-data (normalized),New
+83,21,Timing belt,engine,78062,138062,Kaggle vehicle-maintenance-data (normalized),Good
+84,21,Engine,reported component,,80467,NHTSA complaints/recalls API,11747618
+85,22,Engine oil,fluids,40978,50978,Kaggle vehicle-maintenance-data (normalized),22
+86,22,Brake pads,brakes,20978,50978,Kaggle vehicle-maintenance-data (normalized),Good
+87,22,Timing belt,engine,0,50978,Kaggle vehicle-maintenance-data (normalized),Good
+88,22,Steering,reported component,,50978,NHTSA complaints/recalls API,11747009
+89,23,Engine oil,fluids,67026,77026,Kaggle vehicle-maintenance-data (normalized),23
+90,23,Brake pads,brakes,47026,77026,Kaggle vehicle-maintenance-data (normalized),Worn Out
+91,23,Timing belt,engine,17026,77026,Kaggle vehicle-maintenance-data (normalized),Poor
+92,23,Structure,reported component,,77026,NHTSA complaints/recalls API,11742448
+93,24,Engine oil,fluids,35688,45688,Kaggle vehicle-maintenance-data (normalized),24
+94,24,Brake pads,brakes,15688,45688,Kaggle vehicle-maintenance-data (normalized),Worn Out
+95,24,Timing belt,engine,0,45688,Kaggle vehicle-maintenance-data (normalized),Poor
+96,24,Visibility/Wiper,reported component,,45688,NHTSA complaints/recalls API,11747855
+97,25,Engine oil,fluids,68209,78209,Kaggle vehicle-maintenance-data (normalized),25
+98,25,Brake pads,brakes,48209,78209,Kaggle vehicle-maintenance-data (normalized),New
+99,25,Timing belt,engine,18209,78209,Kaggle vehicle-maintenance-data (normalized),Average
+100,25,Seat Belts,reported component,,78209,NHTSA complaints/recalls API,11746513
+101,26,Engine oil,fluids,112153,122153,Kaggle vehicle-maintenance-data (normalized),26
+102,26,Brake pads,brakes,92153,122153,Kaggle vehicle-maintenance-data (normalized),Worn Out
+103,26,Timing belt,engine,62153,122153,Kaggle vehicle-maintenance-data (normalized),Good
+104,26,Engine And Engine Cooling,reported component,,122153,NHTSA complaints/recalls API,11746432
+105,27,Engine oil,fluids,39535,49535,Kaggle vehicle-maintenance-data (normalized),27
+106,27,Brake pads,brakes,19535,49535,Kaggle vehicle-maintenance-data (normalized),Good
+107,27,Timing belt,engine,0,49535,Kaggle vehicle-maintenance-data (normalized),Good
+108,27,Engine,reported component,,49535,NHTSA complaints/recalls API,11744985
+109,28,Engine oil,fluids,35925,45925,Kaggle vehicle-maintenance-data (normalized),28
+110,28,Brake pads,brakes,15925,45925,Kaggle vehicle-maintenance-data (normalized),New
+111,28,Timing belt,engine,0,45925,Kaggle vehicle-maintenance-data (normalized),Poor
+112,28,Engine And Engine Cooling,reported component,,45925,NHTSA complaints/recalls API,11745632
+113,29,Engine oil,fluids,124871,134871,Kaggle vehicle-maintenance-data (normalized),29
+114,29,Brake pads,brakes,104871,134871,Kaggle vehicle-maintenance-data (normalized),New
+115,29,Timing belt,engine,74871,134871,Kaggle vehicle-maintenance-data (normalized),Good
+116,29,Fuel/Propulsion System,reported component,,134871,NHTSA complaints/recalls API,11742004
+117,30,Engine oil,fluids,40109,50109,Kaggle vehicle-maintenance-data (normalized),30
+118,30,Brake pads,brakes,21261,50109,Kaggle vehicle-maintenance-data (normalized),Good
+119,30,Timing belt,engine,0,50109,Kaggle vehicle-maintenance-data (normalized),Average
+120,30,Electrical System,reported component,,51261,NHTSA complaints/recalls API,11747853
+121,31,Engine oil,fluids,58697,68697,Kaggle vehicle-maintenance-data (normalized),31
+122,31,Brake pads,brakes,38697,68697,Kaggle vehicle-maintenance-data (normalized),New
+123,31,Timing belt,engine,8697,68697,Kaggle vehicle-maintenance-data (normalized),Poor
+124,31,Suspension,reported component,,68697,NHTSA complaints/recalls API,11746422
+125,32,Engine oil,fluids,50898,60898,Kaggle vehicle-maintenance-data (normalized),32
+126,32,Brake pads,brakes,30898,60898,Kaggle vehicle-maintenance-data (normalized),New
+127,32,Timing belt,engine,898,60898,Kaggle vehicle-maintenance-data (normalized),Average
+128,32,Electrical System,reported component,,60898,NHTSA complaints/recalls API,11746683
+129,33,Engine oil,fluids,55788,65788,Kaggle vehicle-maintenance-data (normalized),33
+130,33,Brake pads,brakes,35788,65788,Kaggle vehicle-maintenance-data (normalized),New
+131,33,Timing belt,engine,5788,65788,Kaggle vehicle-maintenance-data (normalized),Average
+132,33,Electrical System,reported component,,65788,NHTSA complaints/recalls API,11742162
+133,34,Engine oil,fluids,64852,74852,Kaggle vehicle-maintenance-data (normalized),34
+134,34,Brake pads,brakes,44852,74852,Kaggle vehicle-maintenance-data (normalized),Good
+135,34,Timing belt,engine,14852,74852,Kaggle vehicle-maintenance-data (normalized),Poor
+136,34,Power Train,reported component,,55917,NHTSA complaints/recalls API,11746045
+137,35,Engine oil,fluids,116785,126785,Kaggle vehicle-maintenance-data (normalized),35
+138,35,Brake pads,brakes,96785,126785,Kaggle vehicle-maintenance-data (normalized),Good
+139,35,Timing belt,engine,66785,126785,Kaggle vehicle-maintenance-data (normalized),Poor
+140,35,Electrical System,reported component,,126785,NHTSA complaints/recalls API,11747465
+141,36,Engine oil,fluids,69405,79405,Kaggle vehicle-maintenance-data (normalized),36
+142,36,Brake pads,brakes,49405,79405,Kaggle vehicle-maintenance-data (normalized),New
+143,36,Timing belt,engine,19405,79405,Kaggle vehicle-maintenance-data (normalized),Poor
+144,36,Unknown Or Other,reported component,,34762,NHTSA complaints/recalls API,11746904
+145,37,Engine oil,fluids,85175,95175,Kaggle vehicle-maintenance-data (normalized),37
+146,37,Brake pads,brakes,65175,95175,Kaggle vehicle-maintenance-data (normalized),Good
+147,37,Timing belt,engine,35175,95175,Kaggle vehicle-maintenance-data (normalized),Good
+148,37,Structure,reported component,,95175,NHTSA complaints/recalls API,11746118
+149,38,Engine oil,fluids,30331,40331,Kaggle vehicle-maintenance-data (normalized),38
+150,38,Brake pads,brakes,10331,40331,Kaggle vehicle-maintenance-data (normalized),Good
+151,38,Timing belt,engine,0,40331,Kaggle vehicle-maintenance-data (normalized),Good
+152,38,Power Train,reported component,,40331,NHTSA complaints/recalls API,11679151
+153,39,Engine oil,fluids,106506,116506,Kaggle vehicle-maintenance-data (normalized),39
+154,39,Brake pads,brakes,86506,116506,Kaggle vehicle-maintenance-data (normalized),Good
+155,39,Timing belt,engine,56506,116506,Kaggle vehicle-maintenance-data (normalized),Good
+156,39,Unknown Or Other,reported component,,116506,NHTSA complaints/recalls API,11745552
+157,40,Engine oil,fluids,30411,40411,Kaggle vehicle-maintenance-data (normalized),40
+158,40,Brake pads,brakes,10411,40411,Kaggle vehicle-maintenance-data (normalized),New
+159,40,Timing belt,engine,0,40411,Kaggle vehicle-maintenance-data (normalized),Good
+160,40,Fuel/Propulsion System,reported component,,40411,NHTSA complaints/recalls API,11742900
+161,41,Engine oil,fluids,133722,143722,Kaggle vehicle-maintenance-data (normalized),41
+162,41,Brake pads,brakes,113722,143722,Kaggle vehicle-maintenance-data (normalized),Worn Out
+163,41,Timing belt,engine,83722,143722,Kaggle vehicle-maintenance-data (normalized),Poor
+164,41,Engine And Engine Cooling,reported component,,143722,NHTSA complaints/recalls API,11743253
+165,42,Engine oil,fluids,43660,53660,Kaggle vehicle-maintenance-data (normalized),42
+166,42,Brake pads,brakes,23660,53660,Kaggle vehicle-maintenance-data (normalized),Worn Out
+167,42,Timing belt,engine,0,53660,Kaggle vehicle-maintenance-data (normalized),Poor
+168,42,Electrical System,reported component,,53660,NHTSA complaints/recalls API,11744494
+169,43,Engine oil,fluids,113366,123366,Kaggle vehicle-maintenance-data (normalized),43
+170,43,Brake pads,brakes,178570,123366,Kaggle vehicle-maintenance-data (normalized),Worn Out
+171,43,Timing belt,engine,148570,123366,Kaggle vehicle-maintenance-data (normalized),Poor
+172,43,Power Train,reported component,,208570,NHTSA complaints/recalls API,11741244
+173,44,Engine oil,fluids,59622,69622,Kaggle vehicle-maintenance-data (normalized),44
+174,44,Brake pads,brakes,77826,69622,Kaggle vehicle-maintenance-data (normalized),Good
+175,44,Timing belt,engine,47826,69622,Kaggle vehicle-maintenance-data (normalized),Average
+176,44,Power Train,reported component,,107826,NHTSA complaints/recalls API,11734517
+177,45,Engine oil,fluids,45600,55600,Kaggle vehicle-maintenance-data (normalized),45
+178,45,Brake pads,brakes,25600,55600,Kaggle vehicle-maintenance-data (normalized),Good
+179,45,Timing belt,engine,0,55600,Kaggle vehicle-maintenance-data (normalized),Average
+180,45,Suspension,reported component,,55600,NHTSA complaints/recalls API,11738925
+181,46,Engine oil,fluids,135079,145079,Kaggle vehicle-maintenance-data (normalized),46
+182,46,Brake pads,brakes,115079,145079,Kaggle vehicle-maintenance-data (normalized),Good
+183,46,Timing belt,engine,85079,145079,Kaggle vehicle-maintenance-data (normalized),Average
+184,46,Engine,reported component,,145079,NHTSA complaints/recalls API,11744248
+185,47,Engine oil,fluids,35427,45427,Kaggle vehicle-maintenance-data (normalized),47
+186,47,Brake pads,brakes,15427,45427,Kaggle vehicle-maintenance-data (normalized),New
+187,47,Timing belt,engine,0,45427,Kaggle vehicle-maintenance-data (normalized),Average
+188,47,Engine,reported component,,45427,NHTSA complaints/recalls API,11747509
+189,48,Engine oil,fluids,36685,46685,Kaggle vehicle-maintenance-data (normalized),48
+190,48,Brake pads,brakes,16685,46685,Kaggle vehicle-maintenance-data (normalized),Worn Out
+191,48,Timing belt,engine,0,46685,Kaggle vehicle-maintenance-data (normalized),Poor
+192,48,Engine,reported component,,46685,NHTSA complaints/recalls API,11745212
+193,49,Engine oil,fluids,101595,111595,Kaggle vehicle-maintenance-data (normalized),49
+194,49,Brake pads,brakes,160617,111595,Kaggle vehicle-maintenance-data (normalized),New
+195,49,Timing belt,engine,130617,111595,Kaggle vehicle-maintenance-data (normalized),Good
+196,49,Engine,reported component,,190617,NHTSA complaints/recalls API,11746085
+197,50,Engine oil,fluids,44099,54099,Kaggle vehicle-maintenance-data (normalized),50
+198,50,Brake pads,brakes,24099,54099,Kaggle vehicle-maintenance-data (normalized),New
+199,50,Timing belt,engine,0,54099,Kaggle vehicle-maintenance-data (normalized),Good
+200,50,Engine And Engine Cooling,reported component,,54099,NHTSA complaints/recalls API,11747729
+201,51,Engine oil,fluids,84775,94775,Kaggle vehicle-maintenance-data (normalized),51
+202,51,Brake pads,brakes,64775,94775,Kaggle vehicle-maintenance-data (normalized),Worn Out
+203,51,Timing belt,engine,34775,94775,Kaggle vehicle-maintenance-data (normalized),Poor
+204,51,Structure,reported component,,78095,NHTSA complaints/recalls API,11746043
+205,52,Engine oil,fluids,49174,59174,Kaggle vehicle-maintenance-data (normalized),52
+206,52,Brake pads,brakes,29174,59174,Kaggle vehicle-maintenance-data (normalized),New
+207,52,Timing belt,engine,0,59174,Kaggle vehicle-maintenance-data (normalized),Average
+208,52,Engine,reported component,,59174,NHTSA complaints/recalls API,11746594
+209,53,Engine oil,fluids,124211,134211,Kaggle vehicle-maintenance-data (normalized),53
+210,53,Brake pads,brakes,104211,134211,Kaggle vehicle-maintenance-data (normalized),Good
+211,53,Timing belt,engine,74211,134211,Kaggle vehicle-maintenance-data (normalized),Average
+212,53,Engine,reported component,,1609,NHTSA complaints/recalls API,11745205
+213,54,Engine oil,fluids,32050,42050,Kaggle vehicle-maintenance-data (normalized),54
+214,54,Brake pads,brakes,67225,42050,Kaggle vehicle-maintenance-data (normalized),Worn Out
+215,54,Timing belt,engine,37225,42050,Kaggle vehicle-maintenance-data (normalized),Poor
+216,54,Electrical System,reported component,,97225,NHTSA complaints/recalls API,11744669
+217,55,Engine oil,fluids,68181,78181,Kaggle vehicle-maintenance-data (normalized),55
+218,55,Brake pads,brakes,130934,78181,Kaggle vehicle-maintenance-data (normalized),Good
+219,55,Timing belt,engine,100934,78181,Kaggle vehicle-maintenance-data (normalized),Good
+220,55,Engine And Engine Cooling,reported component,,160934,NHTSA complaints/recalls API,11742806
+221,56,Engine oil,fluids,42922,52922,Kaggle vehicle-maintenance-data (normalized),56
+222,56,Brake pads,brakes,22922,52922,Kaggle vehicle-maintenance-data (normalized),New
+223,56,Timing belt,engine,0,52922,Kaggle vehicle-maintenance-data (normalized),Poor
+224,56,Power Train,reported component,,52922,NHTSA complaints/recalls API,11743447
+225,57,Engine oil,fluids,57696,67696,Kaggle vehicle-maintenance-data (normalized),57
+226,57,Brake pads,brakes,37696,67696,Kaggle vehicle-maintenance-data (normalized),Good
+227,57,Timing belt,engine,7696,67696,Kaggle vehicle-maintenance-data (normalized),Average
+228,57,Engine,reported component,,67696,NHTSA complaints/recalls API,11747134
+229,58,Engine oil,fluids,50225,60225,Kaggle vehicle-maintenance-data (normalized),58
+230,58,Brake pads,brakes,30225,60225,Kaggle vehicle-maintenance-data (normalized),Worn Out
+231,58,Timing belt,engine,225,60225,Kaggle vehicle-maintenance-data (normalized),Poor
+232,58,Steering,reported component,,60225,NHTSA complaints/recalls API,11747492
+233,59,Engine oil,fluids,43585,53585,Kaggle vehicle-maintenance-data (normalized),59
+234,59,Brake pads,brakes,23585,53585,Kaggle vehicle-maintenance-data (normalized),Good
+235,59,Timing belt,engine,0,53585,Kaggle vehicle-maintenance-data (normalized),Average
+236,59,Engine,reported component,,322,NHTSA complaints/recalls API,11746528
+237,60,Engine oil,fluids,50806,60806,Kaggle vehicle-maintenance-data (normalized),60
+238,60,Brake pads,brakes,30806,60806,Kaggle vehicle-maintenance-data (normalized),New
+239,60,Timing belt,engine,806,60806,Kaggle vehicle-maintenance-data (normalized),Poor
+240,60,Unknown Or Other,reported component,,60806,NHTSA complaints/recalls API,11747405
+241,61,Engine oil,fluids,40950,50950,Kaggle vehicle-maintenance-data (normalized),61
+242,61,Brake pads,brakes,20950,50950,Kaggle vehicle-maintenance-data (normalized),Good
+243,61,Timing belt,engine,0,50950,Kaggle vehicle-maintenance-data (normalized),Good
+244,61,Air Bags,reported component,,50950,NHTSA complaints/recalls API,11743523
+245,62,Engine oil,fluids,126246,136246,Kaggle vehicle-maintenance-data (normalized),62
+246,62,Brake pads,brakes,106246,136246,Kaggle vehicle-maintenance-data (normalized),Worn Out
+247,62,Timing belt,engine,76246,136246,Kaggle vehicle-maintenance-data (normalized),Poor
+248,62,Vehicle Speed Control,reported component,,136246,NHTSA complaints/recalls API,11746864
+249,63,Engine oil,fluids,122715,132715,Kaggle vehicle-maintenance-data (normalized),63
+250,63,Brake pads,brakes,102715,132715,Kaggle vehicle-maintenance-data (normalized),Good
+251,63,Timing belt,engine,72715,132715,Kaggle vehicle-maintenance-data (normalized),Good
+252,63,Power Train,reported component,,132715,NHTSA complaints/recalls API,11741669
+253,64,Engine oil,fluids,73080,83080,Kaggle vehicle-maintenance-data (normalized),64
+254,64,Brake pads,brakes,53080,83080,Kaggle vehicle-maintenance-data (normalized),Good
+255,64,Timing belt,engine,23080,83080,Kaggle vehicle-maintenance-data (normalized),Poor
+256,64,Electrical System,reported component,,121,NHTSA complaints/recalls API,11722751
+257,65,Engine oil,fluids,20514,30514,Kaggle vehicle-maintenance-data (normalized),65
+258,65,Brake pads,brakes,514,30514,Kaggle vehicle-maintenance-data (normalized),Worn Out
+259,65,Timing belt,engine,0,30514,Kaggle vehicle-maintenance-data (normalized),Good
+260,65,Fuel/Propulsion System,reported component,,30514,NHTSA complaints/recalls API,11747315
+261,66,Engine oil,fluids,40105,50105,Kaggle vehicle-maintenance-data (normalized),66
+262,66,Brake pads,brakes,20105,50105,Kaggle vehicle-maintenance-data (normalized),Worn Out
+263,66,Timing belt,engine,0,50105,Kaggle vehicle-maintenance-data (normalized),Poor
+264,66,Service Brakes,reported component,,50105,NHTSA complaints/recalls API,11746925
+265,67,Engine oil,fluids,59012,69012,Kaggle vehicle-maintenance-data (normalized),67
+266,67,Brake pads,brakes,39012,69012,Kaggle vehicle-maintenance-data (normalized),Good
+267,67,Timing belt,engine,9012,69012,Kaggle vehicle-maintenance-data (normalized),Poor
+268,67,Unknown Or Other,reported component,,69012,NHTSA complaints/recalls API,11742512
+269,68,Engine oil,fluids,63096,73096,Kaggle vehicle-maintenance-data (normalized),68
+270,68,Brake pads,brakes,43096,73096,Kaggle vehicle-maintenance-data (normalized),Good
+271,68,Timing belt,engine,13096,73096,Kaggle vehicle-maintenance-data (normalized),Average
+272,68,Suspension,reported component,,73096,NHTSA complaints/recalls API,11745696
+273,69,Engine oil,fluids,45941,55941,Kaggle vehicle-maintenance-data (normalized),69
+274,69,Brake pads,brakes,25941,55941,Kaggle vehicle-maintenance-data (normalized),Good
+275,69,Timing belt,engine,0,55941,Kaggle vehicle-maintenance-data (normalized),Poor
+276,69,Structure,reported component,,55941,NHTSA complaints/recalls API,11747175
+277,70,Engine oil,fluids,83995,93995,Kaggle vehicle-maintenance-data (normalized),70
+278,70,Brake pads,brakes,63995,93995,Kaggle vehicle-maintenance-data (normalized),New
+279,70,Timing belt,engine,33995,93995,Kaggle vehicle-maintenance-data (normalized),Average
+280,70,Steering,reported component,,93995,NHTSA complaints/recalls API,11735422
+281,71,Engine oil,fluids,123401,133401,Kaggle vehicle-maintenance-data (normalized),71
+282,71,Brake pads,brakes,103401,133401,Kaggle vehicle-maintenance-data (normalized),Good
+283,71,Timing belt,engine,73401,133401,Kaggle vehicle-maintenance-data (normalized),Poor
+284,71,Electrical System,reported component,,133401,NHTSA complaints/recalls API,11711118
+285,72,Engine oil,fluids,50746,60746,Kaggle vehicle-maintenance-data (normalized),72
+286,72,Brake pads,brakes,30746,60746,Kaggle vehicle-maintenance-data (normalized),Worn Out
+287,72,Timing belt,engine,746,60746,Kaggle vehicle-maintenance-data (normalized),Poor
+288,72,Electrical System,reported component,,60746,NHTSA complaints/recalls API,11741923
+289,73,Engine oil,fluids,60818,70818,Kaggle vehicle-maintenance-data (normalized),73
+290,73,Brake pads,brakes,40818,70818,Kaggle vehicle-maintenance-data (normalized),Good
+291,73,Timing belt,engine,10818,70818,Kaggle vehicle-maintenance-data (normalized),Good
+292,73,Electrical System,reported component,,70818,NHTSA complaints/recalls API,11745804
+293,74,Engine oil,fluids,79565,89565,Kaggle vehicle-maintenance-data (normalized),74
+294,74,Brake pads,brakes,59565,89565,Kaggle vehicle-maintenance-data (normalized),Worn Out
+295,74,Timing belt,engine,29565,89565,Kaggle vehicle-maintenance-data (normalized),Poor
+296,74,Electrical System,reported component,,89565,NHTSA complaints/recalls API,11747415
+297,75,Engine oil,fluids,76626,86626,Kaggle vehicle-maintenance-data (normalized),75
+298,75,Brake pads,brakes,73962,86626,Kaggle vehicle-maintenance-data (normalized),New
+299,75,Timing belt,engine,43962,86626,Kaggle vehicle-maintenance-data (normalized),Good
+300,75,Power Train,reported component,,103962,NHTSA complaints/recalls API,11747660
+301,76,Engine oil,fluids,32619,42619,Kaggle vehicle-maintenance-data (normalized),76
+302,76,Brake pads,brakes,163121,42619,Kaggle vehicle-maintenance-data (normalized),Good
+303,76,Timing belt,engine,133121,42619,Kaggle vehicle-maintenance-data (normalized),Average
+304,76,Engine,reported component,,193121,NHTSA complaints/recalls API,11743458
+305,77,Engine oil,fluids,26429,36429,Kaggle vehicle-maintenance-data (normalized),77
+306,77,Brake pads,brakes,6429,36429,Kaggle vehicle-maintenance-data (normalized),New
+307,77,Timing belt,engine,0,36429,Kaggle vehicle-maintenance-data (normalized),Good
+308,77,Seats,reported component,,36429,NHTSA complaints/recalls API,11742848
+309,78,Engine oil,fluids,123428,133428,Kaggle vehicle-maintenance-data (normalized),78
+310,78,Brake pads,brakes,169558,133428,Kaggle vehicle-maintenance-data (normalized),Good
+311,78,Timing belt,engine,139558,133428,Kaggle vehicle-maintenance-data (normalized),Good
+312,78,Engine,reported component,,199558,NHTSA complaints/recalls API,11745033
+313,79,Engine oil,fluids,99720,109720,Kaggle vehicle-maintenance-data (normalized),79
+314,79,Brake pads,brakes,79720,109720,Kaggle vehicle-maintenance-data (normalized),Worn Out
+315,79,Timing belt,engine,49720,109720,Kaggle vehicle-maintenance-data (normalized),Average
+316,79,Engine,reported component,,109720,NHTSA complaints/recalls API,11736705
+317,80,Engine oil,fluids,105570,115570,Kaggle vehicle-maintenance-data (normalized),80
+318,80,Brake pads,brakes,85570,115570,Kaggle vehicle-maintenance-data (normalized),Worn Out
+319,80,Timing belt,engine,55570,115570,Kaggle vehicle-maintenance-data (normalized),Good
+320,80,Unknown Or Other,reported component,,115570,NHTSA complaints/recalls API,11680467
+321,81,Engine oil,fluids,113359,123359,Kaggle vehicle-maintenance-data (normalized),81
+322,81,Brake pads,brakes,93359,123359,Kaggle vehicle-maintenance-data (normalized),Good
+323,81,Timing belt,engine,63359,123359,Kaggle vehicle-maintenance-data (normalized),Good
+324,81,Air Bags,reported component,,123359,NHTSA complaints/recalls API,11489978
+325,82,Engine oil,fluids,67846,77846,Kaggle vehicle-maintenance-data (normalized),82
+326,82,Brake pads,brakes,47846,77846,Kaggle vehicle-maintenance-data (normalized),Worn Out
+327,82,Timing belt,engine,17846,77846,Kaggle vehicle-maintenance-data (normalized),Good
+328,82,Electrical System,reported component,,77846,NHTSA complaints/recalls API,11746685
+329,83,Engine oil,fluids,62138,72138,Kaggle vehicle-maintenance-data (normalized),83
+330,83,Brake pads,brakes,42138,72138,Kaggle vehicle-maintenance-data (normalized),Worn Out
+331,83,Timing belt,engine,12138,72138,Kaggle vehicle-maintenance-data (normalized),Poor
+332,83,Electrical System,reported component,,72138,NHTSA complaints/recalls API,11746098
+333,84,Engine oil,fluids,99908,109908,Kaggle vehicle-maintenance-data (normalized),84
+334,84,Brake pads,brakes,79908,109908,Kaggle vehicle-maintenance-data (normalized),New
+335,84,Timing belt,engine,49908,109908,Kaggle vehicle-maintenance-data (normalized),Poor
+336,84,Unknown Or Other,reported component,,109908,NHTSA complaints/recalls API,11747515
+337,85,Engine oil,fluids,87870,97870,Kaggle vehicle-maintenance-data (normalized),85
+338,85,Brake pads,brakes,67870,97870,Kaggle vehicle-maintenance-data (normalized),New
+339,85,Timing belt,engine,37870,97870,Kaggle vehicle-maintenance-data (normalized),Average
+340,85,Suspension,reported component,,85546,NHTSA complaints/recalls API,11744910
+341,86,Engine oil,fluids,43378,53378,Kaggle vehicle-maintenance-data (normalized),86
+342,86,Brake pads,brakes,23378,53378,Kaggle vehicle-maintenance-data (normalized),New
+343,86,Timing belt,engine,0,53378,Kaggle vehicle-maintenance-data (normalized),Average
+344,86,Air Bags,reported component,,53378,NHTSA complaints/recalls API,11745467
+345,87,Engine oil,fluids,109314,119314,Kaggle vehicle-maintenance-data (normalized),87
+346,87,Brake pads,brakes,89314,119314,Kaggle vehicle-maintenance-data (normalized),Worn Out
+347,87,Timing belt,engine,59314,119314,Kaggle vehicle-maintenance-data (normalized),Average
+348,87,Unknown Or Other,reported component,,119314,NHTSA complaints/recalls API,11738249
+349,88,Engine oil,fluids,107296,117296,Kaggle vehicle-maintenance-data (normalized),88
+350,88,Brake pads,brakes,87296,117296,Kaggle vehicle-maintenance-data (normalized),New
+351,88,Timing belt,engine,57296,117296,Kaggle vehicle-maintenance-data (normalized),Good
+352,88,Unknown Or Other,reported component,,65983,NHTSA complaints/recalls API,11736146
+353,89,Engine oil,fluids,57024,67024,Kaggle vehicle-maintenance-data (normalized),89
+354,89,Brake pads,brakes,37024,67024,Kaggle vehicle-maintenance-data (normalized),Worn Out
+355,89,Timing belt,engine,7024,67024,Kaggle vehicle-maintenance-data (normalized),Poor
+356,89,Electrical System,reported component,,67024,NHTSA complaints/recalls API,11742641
+357,90,Engine oil,fluids,63331,73331,Kaggle vehicle-maintenance-data (normalized),90
+358,90,Brake pads,brakes,43331,73331,Kaggle vehicle-maintenance-data (normalized),Worn Out
+359,90,Timing belt,engine,13331,73331,Kaggle vehicle-maintenance-data (normalized),Good
+360,90,Electrical System,reported component,,73331,NHTSA complaints/recalls API,11746233

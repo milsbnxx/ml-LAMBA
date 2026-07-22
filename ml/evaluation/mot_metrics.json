@@ -1,0 +1,5380 @@
+{
+  "source": "DVSA MOT History delta, 6 July 2026",
+  "model_version": "maintenance-risk-baseline-v0.3",
+  "random_state": 42,
+  "sklearn_version": "1.8.0",
+  "python_version": "3.11.2",
+  "selected_model": "hist_gradient_boosting",
+  "high_risk_threshold": 0.48,
+  "minimum_shippable_cv_macro_f1": 0.39,
+  "artifact_path": "ml/training/artifacts/maintenance_risk_model.joblib",
+  "artifact_sha256": "b50a369fe562f617dc68cd98a77d857203ae54a6d2b332bffe60a1c2645c4468",
+  "training_config_path": "ml/training/artifacts/training_config.json",
+  "dataset": {
+    "train": {
+      "rows": 14160,
+      "vehicles": 2154,
+      "risk_distribution": {
+        "low": 9159,
+        "medium": 3662,
+        "high": 1339
+      }
+    },
+    "validation": {
+      "rows": 2948,
+      "vehicles": 451,
+      "risk_distribution": {
+        "low": 1919,
+        "medium": 714,
+        "high": 315
+      }
+    },
+    "test": {
+      "rows": 2925,
+      "vehicles": 440,
+      "risk_distribution": {
+        "low": 1831,
+        "medium": 812,
+        "high": 282
+      }
+    }
+  },
+  "models": [
+    {
+      "model_name": "logistic_regression",
+      "remaining_km_model": "decision_tree_regressor",
+      "metrics": {
+        "risk_accuracy": 0.5885,
+        "risk_macro_f1": 0.4809,
+        "risk_cv_macro_f1_mean": 0.4476,
+        "risk_cv_macro_f1_std": 0.0086,
+        "high_risk_threshold": 0.43,
+        "high_risk_f1": 0.2969,
+        "high_risk_recall": 0.3365,
+        "high_risk_precision": 0.2657,
+        "remaining_km_mae": 7193.11,
+        "remaining_km_rmse": 12211.62,
+        "remaining_km_r2": 0.1963
+      },
+      "validation_prediction_count": 2948,
+      "validation_predictions": [
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 14657,
+          "predicted_remaining_km": 12341
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 18053,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 28849,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4811,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 959,
+          "predicted_remaining_km": 12341
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11492,
+          "predicted_remaining_km": 13904
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 20749,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 13583,
+          "predicted_remaining_km": 29448
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 33547,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 23601,
+          "predicted_remaining_km": 29448
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 21868,
+          "predicted_remaining_km": 29448
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 26512,
+          "predicted_remaining_km": 29448
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 8134,
+          "predicted_remaining_km": 29448
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 35050,
+          "predicted_remaining_km": 29448
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 29005,
+          "predicted_remaining_km": 29448
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 10866,
+          "predicted_remaining_km": 25739
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 9874,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 50792,
+          "predicted_remaining_km": 22302
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 31796,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7891,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 10053,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 31730,
+          "predicted_remaining_km": 12341
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 21792,
+          "predicted_remaining_km": 25739
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 20917,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 14803,
+          "predicted_remaining_km": 12341
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 10826,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 18147,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 5021,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 3978,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 2530,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 2071,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 2550,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 1052,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20167,
+          "predicted_remaining_km": 13904
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 34638,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12454,
+          "predicted_remaining_km": 12341
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 6315,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5287,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5395,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4589,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 7140,
+          "predicted_remaining_km": 22302
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 37248,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 19713,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 23737,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 23605,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 29390,
+          "predicted_remaining_km": 12341
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 13113,
+          "predicted_remaining_km": 25739
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 15577,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11401,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7073,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 9027,
+          "predicted_remaining_km": 12341
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 39482,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 28633,
+          "predicted_remaining_km": 29448
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 7756,
+          "predicted_remaining_km": 25739
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 9736,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 19325,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 13573,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 10496,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 52413,
+          "predicted_remaining_km": 13721
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 15044,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 17136,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9610,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 16220,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11259,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 21450,
+          "predicted_remaining_km": 22302
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 55632,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12995,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 30901,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12276,
+          "predicted_remaining_km": 22302
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 9323,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 7986,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 5782,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 16497,
+          "predicted_remaining_km": 22302
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 44476,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 33692,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11782,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9632,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 8037,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7559,
+          "predicted_remaining_km": 12065
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 12512,
+          "predicted_remaining_km": 22302
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9314,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 26189,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 6004,
+          "predicted_remaining_km": 15754
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 22206,
+          "predicted_remaining_km": 12341
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 19850,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20747,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 21186,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 20599,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 22584,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 19076,
+          "predicted_remaining_km": 21141
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1320,
+          "predicted_remaining_km": 13721
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1368,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 42478,
+          "predicted_remaining_km": 87372
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4294,
+          "predicted_remaining_km": 87372
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3154,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2863,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3772,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 47,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 125,
+          "predicted_remaining_km": 6931
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 57,
+          "predicted_remaining_km": 6931
+        }
+      ]
+    },
+    {
+      "model_name": "random_forest",
+      "remaining_km_model": "random_forest_regressor",
+      "metrics": {
+        "risk_accuracy": 0.6564,
+        "risk_macro_f1": 0.4681,
+        "risk_cv_macro_f1_mean": 0.4155,
+        "risk_cv_macro_f1_std": 0.0055,
+        "high_risk_threshold": 0.22,
+        "high_risk_f1": 0.3074,
+        "high_risk_recall": 0.3079,
+        "high_risk_precision": 0.307,
+        "remaining_km_mae": 6705.12,
+        "remaining_km_rmse": 11766.24,
+        "remaining_km_r2": 0.2539
+      },
+      "validation_prediction_count": 2948,
+      "validation_predictions": [
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 14657,
+          "predicted_remaining_km": 17265
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 18053,
+          "predicted_remaining_km": 17268
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 28849,
+          "predicted_remaining_km": 16327
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4811,
+          "predicted_remaining_km": 19589
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 959,
+          "predicted_remaining_km": 7829
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11492,
+          "predicted_remaining_km": 11733
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 20749,
+          "predicted_remaining_km": 29400
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 13583,
+          "predicted_remaining_km": 25697
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 33547,
+          "predicted_remaining_km": 30469
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 23601,
+          "predicted_remaining_km": 27652
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 21868,
+          "predicted_remaining_km": 22327
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 26512,
+          "predicted_remaining_km": 19497
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 8134,
+          "predicted_remaining_km": 19295
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 35050,
+          "predicted_remaining_km": 36992
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 29005,
+          "predicted_remaining_km": 33293
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 10866,
+          "predicted_remaining_km": 21143
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 9874,
+          "predicted_remaining_km": 11660
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 50792,
+          "predicted_remaining_km": 18702
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 31796,
+          "predicted_remaining_km": 22234
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7891,
+          "predicted_remaining_km": 22043
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 10053,
+          "predicted_remaining_km": 12814
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 31730,
+          "predicted_remaining_km": 13503
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 21792,
+          "predicted_remaining_km": 20833
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 20917,
+          "predicted_remaining_km": 11145
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 14803,
+          "predicted_remaining_km": 10565
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 10826,
+          "predicted_remaining_km": 14168
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 18147,
+          "predicted_remaining_km": 15046
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5021,
+          "predicted_remaining_km": 16284
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3978,
+          "predicted_remaining_km": 7641
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2530,
+          "predicted_remaining_km": 6827
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2071,
+          "predicted_remaining_km": 6225
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2550,
+          "predicted_remaining_km": 7487
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 1052,
+          "predicted_remaining_km": 7767
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20167,
+          "predicted_remaining_km": 6913
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 34638,
+          "predicted_remaining_km": 17870
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12454,
+          "predicted_remaining_km": 9331
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 6315,
+          "predicted_remaining_km": 6415
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5287,
+          "predicted_remaining_km": 5965
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5395,
+          "predicted_remaining_km": 4364
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4589,
+          "predicted_remaining_km": 5618
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7140,
+          "predicted_remaining_km": 19369
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 37248,
+          "predicted_remaining_km": 16670
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 19713,
+          "predicted_remaining_km": 20111
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 23737,
+          "predicted_remaining_km": 18883
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 23605,
+          "predicted_remaining_km": 21017
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 29390,
+          "predicted_remaining_km": 12115
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 13113,
+          "predicted_remaining_km": 26514
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 15577,
+          "predicted_remaining_km": 10959
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11401,
+          "predicted_remaining_km": 14913
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7073,
+          "predicted_remaining_km": 11667
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9027,
+          "predicted_remaining_km": 15694
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 39482,
+          "predicted_remaining_km": 13100
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 28633,
+          "predicted_remaining_km": 28958
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7756,
+          "predicted_remaining_km": 23961
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9736,
+          "predicted_remaining_km": 9713
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 19325,
+          "predicted_remaining_km": 10029
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 13573,
+          "predicted_remaining_km": 19159
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 10496,
+          "predicted_remaining_km": 13694
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 52413,
+          "predicted_remaining_km": 12035
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 15044,
+          "predicted_remaining_km": 12025
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 17136,
+          "predicted_remaining_km": 14608
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9610,
+          "predicted_remaining_km": 18015
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 16220,
+          "predicted_remaining_km": 11108
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11259,
+          "predicted_remaining_km": 10172
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 21450,
+          "predicted_remaining_km": 19284
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 55632,
+          "predicted_remaining_km": 22880
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12995,
+          "predicted_remaining_km": 24022
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 30901,
+          "predicted_remaining_km": 17807
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12276,
+          "predicted_remaining_km": 20050
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9323,
+          "predicted_remaining_km": 9874
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7986,
+          "predicted_remaining_km": 12697
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5782,
+          "predicted_remaining_km": 10466
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 16497,
+          "predicted_remaining_km": 21861
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 44476,
+          "predicted_remaining_km": 23917
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 33692,
+          "predicted_remaining_km": 25297
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11782,
+          "predicted_remaining_km": 19214
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9632,
+          "predicted_remaining_km": 11026
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 8037,
+          "predicted_remaining_km": 10360
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7559,
+          "predicted_remaining_km": 10630
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12512,
+          "predicted_remaining_km": 20124
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 9314,
+          "predicted_remaining_km": 14547
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 26189,
+          "predicted_remaining_km": 18944
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 6004,
+          "predicted_remaining_km": 20060
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 22206,
+          "predicted_remaining_km": 11169
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 19850,
+          "predicted_remaining_km": 17382
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20747,
+          "predicted_remaining_km": 18894
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 21186,
+          "predicted_remaining_km": 24546
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20599,
+          "predicted_remaining_km": 23743
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 22584,
+          "predicted_remaining_km": 26356
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 19076,
+          "predicted_remaining_km": 20154
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1320,
+          "predicted_remaining_km": 7777
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1368,
+          "predicted_remaining_km": 2199
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 42478,
+          "predicted_remaining_km": 63428
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4294,
+          "predicted_remaining_km": 60403
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3154,
+          "predicted_remaining_km": 4742
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2863,
+          "predicted_remaining_km": 2814
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3772,
+          "predicted_remaining_km": 2508
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 47,
+          "predicted_remaining_km": 4384
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 125,
+          "predicted_remaining_km": 224
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 57,
+          "predicted_remaining_km": 263
+        }
+      ]
+    },
+    {
+      "model_name": "extra_trees",
+      "remaining_km_model": "extra_trees_regressor",
+      "metrics": {
+        "risk_accuracy": 0.6231,
+        "risk_macro_f1": 0.4494,
+        "risk_cv_macro_f1_mean": 0.4094,
+        "risk_cv_macro_f1_std": 0.0058,
+        "high_risk_threshold": 0.22,
+        "high_risk_f1": 0.2776,
+        "high_risk_recall": 0.3111,
+        "high_risk_precision": 0.2506,
+        "remaining_km_mae": 6951.93,
+        "remaining_km_rmse": 12463.94,
+        "remaining_km_r2": 0.1627
+      },
+      "validation_prediction_count": 2948,
+      "validation_predictions": [
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 14657,
+          "predicted_remaining_km": 17467
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 18053,
+          "predicted_remaining_km": 18440
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 28849,
+          "predicted_remaining_km": 18616
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 4811,
+          "predicted_remaining_km": 16142
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 959,
+          "predicted_remaining_km": 8615
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11492,
+          "predicted_remaining_km": 12784
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 20749,
+          "predicted_remaining_km": 22461
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 13583,
+          "predicted_remaining_km": 24876
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 33547,
+          "predicted_remaining_km": 26276
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 23601,
+          "predicted_remaining_km": 34557
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 21868,
+          "predicted_remaining_km": 19585
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 26512,
+          "predicted_remaining_km": 18671
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 8134,
+          "predicted_remaining_km": 18820
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 35050,
+          "predicted_remaining_km": 33350
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 29005,
+          "predicted_remaining_km": 27334
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 10866,
+          "predicted_remaining_km": 20144
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 9874,
+          "predicted_remaining_km": 9853
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 50792,
+          "predicted_remaining_km": 16750
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 31796,
+          "predicted_remaining_km": 21461
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7891,
+          "predicted_remaining_km": 21560
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 10053,
+          "predicted_remaining_km": 12703
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 31730,
+          "predicted_remaining_km": 13161
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 21792,
+          "predicted_remaining_km": 22911
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 20917,
+          "predicted_remaining_km": 13032
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 14803,
+          "predicted_remaining_km": 9565
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 10826,
+          "predicted_remaining_km": 12740
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 18147,
+          "predicted_remaining_km": 13748
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5021,
+          "predicted_remaining_km": 20261
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3978,
+          "predicted_remaining_km": 6808
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2530,
+          "predicted_remaining_km": 8282
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2071,
+          "predicted_remaining_km": 8869
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2550,
+          "predicted_remaining_km": 10401
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 1052,
+          "predicted_remaining_km": 8629
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20167,
+          "predicted_remaining_km": 8440
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 34638,
+          "predicted_remaining_km": 16643
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12454,
+          "predicted_remaining_km": 9028
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 6315,
+          "predicted_remaining_km": 5286
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5287,
+          "predicted_remaining_km": 4712
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5395,
+          "predicted_remaining_km": 4601
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4589,
+          "predicted_remaining_km": 5299
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7140,
+          "predicted_remaining_km": 19008
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 37248,
+          "predicted_remaining_km": 14467
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 19713,
+          "predicted_remaining_km": 19133
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 23737,
+          "predicted_remaining_km": 15734
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 23605,
+          "predicted_remaining_km": 18789
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 29390,
+          "predicted_remaining_km": 9548
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 13113,
+          "predicted_remaining_km": 26578
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 15577,
+          "predicted_remaining_km": 11664
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11401,
+          "predicted_remaining_km": 15406
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7073,
+          "predicted_remaining_km": 11993
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 9027,
+          "predicted_remaining_km": 14421
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 39482,
+          "predicted_remaining_km": 11778
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 28633,
+          "predicted_remaining_km": 25649
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7756,
+          "predicted_remaining_km": 24396
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9736,
+          "predicted_remaining_km": 6755
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 19325,
+          "predicted_remaining_km": 8615
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 13573,
+          "predicted_remaining_km": 17960
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 10496,
+          "predicted_remaining_km": 12819
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 52413,
+          "predicted_remaining_km": 12292
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 15044,
+          "predicted_remaining_km": 14170
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 17136,
+          "predicted_remaining_km": 14942
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9610,
+          "predicted_remaining_km": 15157
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 16220,
+          "predicted_remaining_km": 10450
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11259,
+          "predicted_remaining_km": 11482
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 21450,
+          "predicted_remaining_km": 18885
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 55632,
+          "predicted_remaining_km": 21081
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12995,
+          "predicted_remaining_km": 25397
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 30901,
+          "predicted_remaining_km": 16950
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12276,
+          "predicted_remaining_km": 21632
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9323,
+          "predicted_remaining_km": 11182
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7986,
+          "predicted_remaining_km": 12582
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5782,
+          "predicted_remaining_km": 11707
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 16497,
+          "predicted_remaining_km": 18276
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 44476,
+          "predicted_remaining_km": 21130
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 33692,
+          "predicted_remaining_km": 26396
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11782,
+          "predicted_remaining_km": 17822
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9632,
+          "predicted_remaining_km": 10177
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 8037,
+          "predicted_remaining_km": 8876
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7559,
+          "predicted_remaining_km": 10900
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12512,
+          "predicted_remaining_km": 22591
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 9314,
+          "predicted_remaining_km": 13085
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 26189,
+          "predicted_remaining_km": 17648
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 6004,
+          "predicted_remaining_km": 17280
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 22206,
+          "predicted_remaining_km": 9436
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 19850,
+          "predicted_remaining_km": 16964
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 20747,
+          "predicted_remaining_km": 20872
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 21186,
+          "predicted_remaining_km": 25078
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20599,
+          "predicted_remaining_km": 26506
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 22584,
+          "predicted_remaining_km": 29184
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 19076,
+          "predicted_remaining_km": 22570
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1320,
+          "predicted_remaining_km": 3704
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1368,
+          "predicted_remaining_km": 1449
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 42478,
+          "predicted_remaining_km": 1150
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4294,
+          "predicted_remaining_km": 1029
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3154,
+          "predicted_remaining_km": 3278
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2863,
+          "predicted_remaining_km": 2599
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3772,
+          "predicted_remaining_km": 2043
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 47,
+          "predicted_remaining_km": 3504
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 125,
+          "predicted_remaining_km": 647
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 57,
+          "predicted_remaining_km": 455
+        }
+      ]
+    },
+    {
+      "model_name": "hist_gradient_boosting",
+      "remaining_km_model": "random_forest_regressor",
+      "metrics": {
+        "risk_accuracy": 0.6238,
+        "risk_macro_f1": 0.4967,
+        "risk_cv_macro_f1_mean": 0.4642,
+        "risk_cv_macro_f1_std": 0.0122,
+        "high_risk_threshold": 0.48,
+        "high_risk_f1": 0.291,
+        "high_risk_recall": 0.3016,
+        "high_risk_precision": 0.2811,
+        "remaining_km_mae": 6705.12,
+        "remaining_km_rmse": 11766.24,
+        "remaining_km_r2": 0.2539
+      },
+      "validation_prediction_count": 2948,
+      "validation_predictions": [
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 14657,
+          "predicted_remaining_km": 17265
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 18053,
+          "predicted_remaining_km": 17268
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 28849,
+          "predicted_remaining_km": 16327
+        },
+        {
+          "vehicle_id": "007ca9d454ab04dd45fe",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4811,
+          "predicted_remaining_km": 19589
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 959,
+          "predicted_remaining_km": 7829
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 11492,
+          "predicted_remaining_km": 11733
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 20749,
+          "predicted_remaining_km": 29400
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 13583,
+          "predicted_remaining_km": 25697
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 33547,
+          "predicted_remaining_km": 30469
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 23601,
+          "predicted_remaining_km": 27652
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 21868,
+          "predicted_remaining_km": 22327
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 26512,
+          "predicted_remaining_km": 19497
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 8134,
+          "predicted_remaining_km": 19295
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 35050,
+          "predicted_remaining_km": 36992
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 29005,
+          "predicted_remaining_km": 33293
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 10866,
+          "predicted_remaining_km": 21143
+        },
+        {
+          "vehicle_id": "00a373b874aa0e91c19d",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 9874,
+          "predicted_remaining_km": 11660
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 50792,
+          "predicted_remaining_km": 18702
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 31796,
+          "predicted_remaining_km": 22234
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7891,
+          "predicted_remaining_km": 22043
+        },
+        {
+          "vehicle_id": "0175c32a4444b97d55e6",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 10053,
+          "predicted_remaining_km": 12814
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 31730,
+          "predicted_remaining_km": 13503
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 21792,
+          "predicted_remaining_km": 20833
+        },
+        {
+          "vehicle_id": "0317cc4d3685c5520b97",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 20917,
+          "predicted_remaining_km": 11145
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 14803,
+          "predicted_remaining_km": 10565
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 10826,
+          "predicted_remaining_km": 14168
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 18147,
+          "predicted_remaining_km": 15046
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 5021,
+          "predicted_remaining_km": 16284
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3978,
+          "predicted_remaining_km": 7641
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2530,
+          "predicted_remaining_km": 6827
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 2071,
+          "predicted_remaining_km": 6225
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2550,
+          "predicted_remaining_km": 7487
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 1052,
+          "predicted_remaining_km": 7767
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20167,
+          "predicted_remaining_km": 6913
+        },
+        {
+          "vehicle_id": "0332a57ea7fac6091f9f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 34638,
+          "predicted_remaining_km": 17870
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12454,
+          "predicted_remaining_km": 9331
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 6315,
+          "predicted_remaining_km": 6415
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5287,
+          "predicted_remaining_km": 5965
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 5395,
+          "predicted_remaining_km": 4364
+        },
+        {
+          "vehicle_id": "03863dbe7e7a8dcbef79",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4589,
+          "predicted_remaining_km": 5618
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 7140,
+          "predicted_remaining_km": 19369
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 37248,
+          "predicted_remaining_km": 16670
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 19713,
+          "predicted_remaining_km": 20111
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 23737,
+          "predicted_remaining_km": 18883
+        },
+        {
+          "vehicle_id": "03d29f4f367f33b4b6f0",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 23605,
+          "predicted_remaining_km": 21017
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 29390,
+          "predicted_remaining_km": 12115
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 13113,
+          "predicted_remaining_km": 26514
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 15577,
+          "predicted_remaining_km": 10959
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 11401,
+          "predicted_remaining_km": 14913
+        },
+        {
+          "vehicle_id": "046116e3a5bdfe3c8a6a",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7073,
+          "predicted_remaining_km": 11667
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 9027,
+          "predicted_remaining_km": 15694
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 39482,
+          "predicted_remaining_km": 13100
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 28633,
+          "predicted_remaining_km": 28958
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 7756,
+          "predicted_remaining_km": 23961
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 9736,
+          "predicted_remaining_km": 9713
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 19325,
+          "predicted_remaining_km": 10029
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 13573,
+          "predicted_remaining_km": 19159
+        },
+        {
+          "vehicle_id": "04f0756acded88f639eb",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 10496,
+          "predicted_remaining_km": 13694
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 52413,
+          "predicted_remaining_km": 12035
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 15044,
+          "predicted_remaining_km": 12025
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 17136,
+          "predicted_remaining_km": 14608
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9610,
+          "predicted_remaining_km": 18015
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 16220,
+          "predicted_remaining_km": 11108
+        },
+        {
+          "vehicle_id": "0545cc5f8dee1f6b589c",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 11259,
+          "predicted_remaining_km": 10172
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 21450,
+          "predicted_remaining_km": 19284
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 55632,
+          "predicted_remaining_km": 22880
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 12995,
+          "predicted_remaining_km": 24022
+        },
+        {
+          "vehicle_id": "0549f9d9b6d5cd28bc5f",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 30901,
+          "predicted_remaining_km": 17807
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 12276,
+          "predicted_remaining_km": 20050
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9323,
+          "predicted_remaining_km": 9874
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7986,
+          "predicted_remaining_km": 12697
+        },
+        {
+          "vehicle_id": "071b351f34eded9c654b",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 5782,
+          "predicted_remaining_km": 10466
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 16497,
+          "predicted_remaining_km": 21861
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 44476,
+          "predicted_remaining_km": 23917
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 33692,
+          "predicted_remaining_km": 25297
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 11782,
+          "predicted_remaining_km": 19214
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 9632,
+          "predicted_remaining_km": 11026
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 8037,
+          "predicted_remaining_km": 10360
+        },
+        {
+          "vehicle_id": "077ae44d567ebf4e1457",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 7559,
+          "predicted_remaining_km": 10630
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 12512,
+          "predicted_remaining_km": 20124
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 9314,
+          "predicted_remaining_km": 14547
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 26189,
+          "predicted_remaining_km": 18944
+        },
+        {
+          "vehicle_id": "085d8ada46140f774eec",
+          "actual_risk_level": "high",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 6004,
+          "predicted_remaining_km": 20060
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 22206,
+          "predicted_remaining_km": 11169
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 19850,
+          "predicted_remaining_km": 17382
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20747,
+          "predicted_remaining_km": 18894
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 21186,
+          "predicted_remaining_km": 24546
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 20599,
+          "predicted_remaining_km": 23743
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "high",
+          "actual_remaining_km": 22584,
+          "predicted_remaining_km": 26356
+        },
+        {
+          "vehicle_id": "08827b555b937abd44c2",
+          "actual_risk_level": "medium",
+          "predicted_risk_level": "medium",
+          "actual_remaining_km": 19076,
+          "predicted_remaining_km": 20154
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1320,
+          "predicted_remaining_km": 7777
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 1368,
+          "predicted_remaining_km": 2199
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 42478,
+          "predicted_remaining_km": 63428
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 4294,
+          "predicted_remaining_km": 60403
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3154,
+          "predicted_remaining_km": 4742
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 2863,
+          "predicted_remaining_km": 2814
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 3772,
+          "predicted_remaining_km": 2508
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 47,
+          "predicted_remaining_km": 4384
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 125,
+          "predicted_remaining_km": 224
+        },
+        {
+          "vehicle_id": "0a16bb55f9a14b9ba2e1",
+          "actual_risk_level": "low",
+          "predicted_risk_level": "low",
+          "actual_remaining_km": 57,
+          "predicted_remaining_km": 263
+        }
+      ]
+    }
+  ],
+  "selected_model_validation": {
+    "model_name": "hist_gradient_boosting",
+    "remaining_km_model": "random_forest_regressor",
+    "metrics": {
+      "risk_accuracy": 0.6238,
+      "risk_macro_f1": 0.4967,
+      "risk_cv_macro_f1_mean": 0.4642,
+      "risk_cv_macro_f1_std": 0.0122,
+      "high_risk_threshold": 0.48,
+      "high_risk_f1": 0.291,
+      "high_risk_recall": 0.3016,
+      "high_risk_precision": 0.2811,
+      "remaining_km_mae": 6705.12,
+      "remaining_km_rmse": 11766.24,
+      "remaining_km_r2": 0.2539
+    },
+    "validation_prediction_count": 2948,
+    "validation_predictions": [
+      {
+        "vehicle_id": "007ca9d454ab04dd45fe",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 14657,
+        "predicted_remaining_km": 17265
+      },
+      {
+        "vehicle_id": "007ca9d454ab04dd45fe",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 18053,
+        "predicted_remaining_km": 17268
+      },
+      {
+        "vehicle_id": "007ca9d454ab04dd45fe",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 28849,
+        "predicted_remaining_km": 16327
+      },
+      {
+        "vehicle_id": "007ca9d454ab04dd45fe",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 4811,
+        "predicted_remaining_km": 19589
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 959,
+        "predicted_remaining_km": 7829
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 11492,
+        "predicted_remaining_km": 11733
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 20749,
+        "predicted_remaining_km": 29400
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 13583,
+        "predicted_remaining_km": 25697
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 33547,
+        "predicted_remaining_km": 30469
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 23601,
+        "predicted_remaining_km": 27652
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 21868,
+        "predicted_remaining_km": 22327
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 26512,
+        "predicted_remaining_km": 19497
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 8134,
+        "predicted_remaining_km": 19295
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 35050,
+        "predicted_remaining_km": 36992
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 29005,
+        "predicted_remaining_km": 33293
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 10866,
+        "predicted_remaining_km": 21143
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9874,
+        "predicted_remaining_km": 11660
+      },
+      {
+        "vehicle_id": "0175c32a4444b97d55e6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 50792,
+        "predicted_remaining_km": 18702
+      },
+      {
+        "vehicle_id": "0175c32a4444b97d55e6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 31796,
+        "predicted_remaining_km": 22234
+      },
+      {
+        "vehicle_id": "0175c32a4444b97d55e6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 7891,
+        "predicted_remaining_km": 22043
+      },
+      {
+        "vehicle_id": "0175c32a4444b97d55e6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 10053,
+        "predicted_remaining_km": 12814
+      },
+      {
+        "vehicle_id": "0317cc4d3685c5520b97",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 31730,
+        "predicted_remaining_km": 13503
+      },
+      {
+        "vehicle_id": "0317cc4d3685c5520b97",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 21792,
+        "predicted_remaining_km": 20833
+      },
+      {
+        "vehicle_id": "0317cc4d3685c5520b97",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 20917,
+        "predicted_remaining_km": 11145
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 14803,
+        "predicted_remaining_km": 10565
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 10826,
+        "predicted_remaining_km": 14168
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 18147,
+        "predicted_remaining_km": 15046
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 5021,
+        "predicted_remaining_km": 16284
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3978,
+        "predicted_remaining_km": 7641
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2530,
+        "predicted_remaining_km": 6827
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 2071,
+        "predicted_remaining_km": 6225
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2550,
+        "predicted_remaining_km": 7487
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 1052,
+        "predicted_remaining_km": 7767
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 20167,
+        "predicted_remaining_km": 6913
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 34638,
+        "predicted_remaining_km": 17870
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 12454,
+        "predicted_remaining_km": 9331
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 6315,
+        "predicted_remaining_km": 6415
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 5287,
+        "predicted_remaining_km": 5965
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 5395,
+        "predicted_remaining_km": 4364
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 4589,
+        "predicted_remaining_km": 5618
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 7140,
+        "predicted_remaining_km": 19369
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 37248,
+        "predicted_remaining_km": 16670
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 19713,
+        "predicted_remaining_km": 20111
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 23737,
+        "predicted_remaining_km": 18883
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 23605,
+        "predicted_remaining_km": 21017
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 29390,
+        "predicted_remaining_km": 12115
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 13113,
+        "predicted_remaining_km": 26514
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 15577,
+        "predicted_remaining_km": 10959
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 11401,
+        "predicted_remaining_km": 14913
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 7073,
+        "predicted_remaining_km": 11667
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9027,
+        "predicted_remaining_km": 15694
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 39482,
+        "predicted_remaining_km": 13100
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 28633,
+        "predicted_remaining_km": 28958
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 7756,
+        "predicted_remaining_km": 23961
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9736,
+        "predicted_remaining_km": 9713
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 19325,
+        "predicted_remaining_km": 10029
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 13573,
+        "predicted_remaining_km": 19159
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 10496,
+        "predicted_remaining_km": 13694
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 52413,
+        "predicted_remaining_km": 12035
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 15044,
+        "predicted_remaining_km": 12025
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 17136,
+        "predicted_remaining_km": 14608
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 9610,
+        "predicted_remaining_km": 18015
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 16220,
+        "predicted_remaining_km": 11108
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 11259,
+        "predicted_remaining_km": 10172
+      },
+      {
+        "vehicle_id": "0549f9d9b6d5cd28bc5f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 21450,
+        "predicted_remaining_km": 19284
+      },
+      {
+        "vehicle_id": "0549f9d9b6d5cd28bc5f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 55632,
+        "predicted_remaining_km": 22880
+      },
+      {
+        "vehicle_id": "0549f9d9b6d5cd28bc5f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 12995,
+        "predicted_remaining_km": 24022
+      },
+      {
+        "vehicle_id": "0549f9d9b6d5cd28bc5f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 30901,
+        "predicted_remaining_km": 17807
+      },
+      {
+        "vehicle_id": "071b351f34eded9c654b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 12276,
+        "predicted_remaining_km": 20050
+      },
+      {
+        "vehicle_id": "071b351f34eded9c654b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 9323,
+        "predicted_remaining_km": 9874
+      },
+      {
+        "vehicle_id": "071b351f34eded9c654b",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 7986,
+        "predicted_remaining_km": 12697
+      },
+      {
+        "vehicle_id": "071b351f34eded9c654b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 5782,
+        "predicted_remaining_km": 10466
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 16497,
+        "predicted_remaining_km": 21861
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 44476,
+        "predicted_remaining_km": 23917
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 33692,
+        "predicted_remaining_km": 25297
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 11782,
+        "predicted_remaining_km": 19214
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 9632,
+        "predicted_remaining_km": 11026
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 8037,
+        "predicted_remaining_km": 10360
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 7559,
+        "predicted_remaining_km": 10630
+      },
+      {
+        "vehicle_id": "085d8ada46140f774eec",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 12512,
+        "predicted_remaining_km": 20124
+      },
+      {
+        "vehicle_id": "085d8ada46140f774eec",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9314,
+        "predicted_remaining_km": 14547
+      },
+      {
+        "vehicle_id": "085d8ada46140f774eec",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 26189,
+        "predicted_remaining_km": 18944
+      },
+      {
+        "vehicle_id": "085d8ada46140f774eec",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 6004,
+        "predicted_remaining_km": 20060
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 22206,
+        "predicted_remaining_km": 11169
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 19850,
+        "predicted_remaining_km": 17382
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 20747,
+        "predicted_remaining_km": 18894
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 21186,
+        "predicted_remaining_km": 24546
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 20599,
+        "predicted_remaining_km": 23743
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 22584,
+        "predicted_remaining_km": 26356
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 19076,
+        "predicted_remaining_km": 20154
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1320,
+        "predicted_remaining_km": 7777
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1368,
+        "predicted_remaining_km": 2199
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 42478,
+        "predicted_remaining_km": 63428
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 4294,
+        "predicted_remaining_km": 60403
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3154,
+        "predicted_remaining_km": 4742
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2863,
+        "predicted_remaining_km": 2814
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3772,
+        "predicted_remaining_km": 2508
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 47,
+        "predicted_remaining_km": 4384
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 125,
+        "predicted_remaining_km": 224
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 57,
+        "predicted_remaining_km": 263
+      }
+    ]
+  },
+  "validation": {
+    "rows": 2948,
+    "vehicles": 451,
+    "risk_distribution": {
+      "low": 1919,
+      "medium": 714,
+      "high": 315
+    },
+    "classification": {
+      "accuracy": 0.6238,
+      "precision_macro": 0.493,
+      "recall_macro": 0.5025,
+      "f1_macro": 0.4967,
+      "per_class": {
+        "low": {
+          "precision": 0.7841606246514222,
+          "recall": 0.7326732673267327,
+          "f1-score": 0.7575431034482759,
+          "support": 1919.0
+        },
+        "medium": {
+          "precision": 0.41370869033047736,
+          "recall": 0.4733893557422969,
+          "f1-score": 0.44154147615937295,
+          "support": 714.0
+        },
+        "high": {
+          "precision": 0.28106508875739644,
+          "recall": 0.30158730158730157,
+          "f1-score": 0.29096477794793263,
+          "support": 315.0
+        },
+        "accuracy": 0.6238127544097694,
+        "macro avg": {
+          "precision": 0.4929781345797653,
+          "recall": 0.5025499748854437,
+          "f1-score": 0.49668311918519387,
+          "support": 2948.0
+        },
+        "weighted avg": {
+          "precision": 0.6406810537858277,
+          "recall": 0.6238127544097694,
+          "f1-score": 0.631153234243091,
+          "support": 2948.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1406,
+          386,
+          127
+        ],
+        [
+          260,
+          338,
+          116
+        ],
+        [
+          127,
+          93,
+          95
+        ]
+      ]
+    },
+    "remaining_km_regression": {
+      "mae": 6705.12,
+      "rmse": 11766.24,
+      "r2": 0.2539
+    },
+    "predictions": [
+      {
+        "vehicle_id": "007ca9d454ab04dd45fe",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 14657,
+        "predicted_remaining_km": 17265
+      },
+      {
+        "vehicle_id": "007ca9d454ab04dd45fe",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 18053,
+        "predicted_remaining_km": 17268
+      },
+      {
+        "vehicle_id": "007ca9d454ab04dd45fe",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 28849,
+        "predicted_remaining_km": 16327
+      },
+      {
+        "vehicle_id": "007ca9d454ab04dd45fe",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 4811,
+        "predicted_remaining_km": 19589
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 959,
+        "predicted_remaining_km": 7829
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 11492,
+        "predicted_remaining_km": 11733
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 20749,
+        "predicted_remaining_km": 29400
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 13583,
+        "predicted_remaining_km": 25697
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 33547,
+        "predicted_remaining_km": 30469
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 23601,
+        "predicted_remaining_km": 27652
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 21868,
+        "predicted_remaining_km": 22327
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 26512,
+        "predicted_remaining_km": 19497
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 8134,
+        "predicted_remaining_km": 19295
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 35050,
+        "predicted_remaining_km": 36992
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 29005,
+        "predicted_remaining_km": 33293
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 10866,
+        "predicted_remaining_km": 21143
+      },
+      {
+        "vehicle_id": "00a373b874aa0e91c19d",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9874,
+        "predicted_remaining_km": 11660
+      },
+      {
+        "vehicle_id": "0175c32a4444b97d55e6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 50792,
+        "predicted_remaining_km": 18702
+      },
+      {
+        "vehicle_id": "0175c32a4444b97d55e6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 31796,
+        "predicted_remaining_km": 22234
+      },
+      {
+        "vehicle_id": "0175c32a4444b97d55e6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 7891,
+        "predicted_remaining_km": 22043
+      },
+      {
+        "vehicle_id": "0175c32a4444b97d55e6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 10053,
+        "predicted_remaining_km": 12814
+      },
+      {
+        "vehicle_id": "0317cc4d3685c5520b97",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 31730,
+        "predicted_remaining_km": 13503
+      },
+      {
+        "vehicle_id": "0317cc4d3685c5520b97",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 21792,
+        "predicted_remaining_km": 20833
+      },
+      {
+        "vehicle_id": "0317cc4d3685c5520b97",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 20917,
+        "predicted_remaining_km": 11145
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 14803,
+        "predicted_remaining_km": 10565
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 10826,
+        "predicted_remaining_km": 14168
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 18147,
+        "predicted_remaining_km": 15046
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 5021,
+        "predicted_remaining_km": 16284
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3978,
+        "predicted_remaining_km": 7641
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2530,
+        "predicted_remaining_km": 6827
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 2071,
+        "predicted_remaining_km": 6225
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2550,
+        "predicted_remaining_km": 7487
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 1052,
+        "predicted_remaining_km": 7767
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 20167,
+        "predicted_remaining_km": 6913
+      },
+      {
+        "vehicle_id": "0332a57ea7fac6091f9f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 34638,
+        "predicted_remaining_km": 17870
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 12454,
+        "predicted_remaining_km": 9331
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 6315,
+        "predicted_remaining_km": 6415
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 5287,
+        "predicted_remaining_km": 5965
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 5395,
+        "predicted_remaining_km": 4364
+      },
+      {
+        "vehicle_id": "03863dbe7e7a8dcbef79",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 4589,
+        "predicted_remaining_km": 5618
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 7140,
+        "predicted_remaining_km": 19369
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 37248,
+        "predicted_remaining_km": 16670
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 19713,
+        "predicted_remaining_km": 20111
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 23737,
+        "predicted_remaining_km": 18883
+      },
+      {
+        "vehicle_id": "03d29f4f367f33b4b6f0",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 23605,
+        "predicted_remaining_km": 21017
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 29390,
+        "predicted_remaining_km": 12115
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 13113,
+        "predicted_remaining_km": 26514
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 15577,
+        "predicted_remaining_km": 10959
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 11401,
+        "predicted_remaining_km": 14913
+      },
+      {
+        "vehicle_id": "046116e3a5bdfe3c8a6a",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 7073,
+        "predicted_remaining_km": 11667
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9027,
+        "predicted_remaining_km": 15694
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 39482,
+        "predicted_remaining_km": 13100
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 28633,
+        "predicted_remaining_km": 28958
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 7756,
+        "predicted_remaining_km": 23961
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9736,
+        "predicted_remaining_km": 9713
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 19325,
+        "predicted_remaining_km": 10029
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 13573,
+        "predicted_remaining_km": 19159
+      },
+      {
+        "vehicle_id": "04f0756acded88f639eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 10496,
+        "predicted_remaining_km": 13694
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 52413,
+        "predicted_remaining_km": 12035
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 15044,
+        "predicted_remaining_km": 12025
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 17136,
+        "predicted_remaining_km": 14608
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 9610,
+        "predicted_remaining_km": 18015
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 16220,
+        "predicted_remaining_km": 11108
+      },
+      {
+        "vehicle_id": "0545cc5f8dee1f6b589c",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 11259,
+        "predicted_remaining_km": 10172
+      },
+      {
+        "vehicle_id": "0549f9d9b6d5cd28bc5f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 21450,
+        "predicted_remaining_km": 19284
+      },
+      {
+        "vehicle_id": "0549f9d9b6d5cd28bc5f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 55632,
+        "predicted_remaining_km": 22880
+      },
+      {
+        "vehicle_id": "0549f9d9b6d5cd28bc5f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 12995,
+        "predicted_remaining_km": 24022
+      },
+      {
+        "vehicle_id": "0549f9d9b6d5cd28bc5f",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 30901,
+        "predicted_remaining_km": 17807
+      },
+      {
+        "vehicle_id": "071b351f34eded9c654b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 12276,
+        "predicted_remaining_km": 20050
+      },
+      {
+        "vehicle_id": "071b351f34eded9c654b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 9323,
+        "predicted_remaining_km": 9874
+      },
+      {
+        "vehicle_id": "071b351f34eded9c654b",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 7986,
+        "predicted_remaining_km": 12697
+      },
+      {
+        "vehicle_id": "071b351f34eded9c654b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 5782,
+        "predicted_remaining_km": 10466
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 16497,
+        "predicted_remaining_km": 21861
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 44476,
+        "predicted_remaining_km": 23917
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 33692,
+        "predicted_remaining_km": 25297
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 11782,
+        "predicted_remaining_km": 19214
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 9632,
+        "predicted_remaining_km": 11026
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 8037,
+        "predicted_remaining_km": 10360
+      },
+      {
+        "vehicle_id": "077ae44d567ebf4e1457",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 7559,
+        "predicted_remaining_km": 10630
+      },
+      {
+        "vehicle_id": "085d8ada46140f774eec",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 12512,
+        "predicted_remaining_km": 20124
+      },
+      {
+        "vehicle_id": "085d8ada46140f774eec",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9314,
+        "predicted_remaining_km": 14547
+      },
+      {
+        "vehicle_id": "085d8ada46140f774eec",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 26189,
+        "predicted_remaining_km": 18944
+      },
+      {
+        "vehicle_id": "085d8ada46140f774eec",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 6004,
+        "predicted_remaining_km": 20060
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 22206,
+        "predicted_remaining_km": 11169
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 19850,
+        "predicted_remaining_km": 17382
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 20747,
+        "predicted_remaining_km": 18894
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 21186,
+        "predicted_remaining_km": 24546
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 20599,
+        "predicted_remaining_km": 23743
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 22584,
+        "predicted_remaining_km": 26356
+      },
+      {
+        "vehicle_id": "08827b555b937abd44c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 19076,
+        "predicted_remaining_km": 20154
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1320,
+        "predicted_remaining_km": 7777
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1368,
+        "predicted_remaining_km": 2199
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 42478,
+        "predicted_remaining_km": 63428
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 4294,
+        "predicted_remaining_km": 60403
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3154,
+        "predicted_remaining_km": 4742
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2863,
+        "predicted_remaining_km": 2814
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3772,
+        "predicted_remaining_km": 2508
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 47,
+        "predicted_remaining_km": 4384
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 125,
+        "predicted_remaining_km": 224
+      },
+      {
+        "vehicle_id": "0a16bb55f9a14b9ba2e1",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 57,
+        "predicted_remaining_km": 263
+      }
+    ],
+    "calibration": {
+      "available": true,
+      "multiclass_brier_score": 0.5298,
+      "per_class": {
+        "low": {
+          "brier_score": 0.2369,
+          "mean_predicted_probability": 0.4206,
+          "observed_frequency": 0.6509
+        },
+        "medium": {
+          "brier_score": 0.1693,
+          "mean_predicted_probability": 0.3108,
+          "observed_frequency": 0.2422
+        },
+        "high": {
+          "brier_score": 0.1236,
+          "mean_predicted_probability": 0.2686,
+          "observed_frequency": 0.1069
+        }
+      },
+      "confidence_bins": [
+        {
+          "confidence_range": "0.0-0.4",
+          "count": 126,
+          "mean_confidence": 0.3778,
+          "accuracy": 0.3968
+        },
+        {
+          "confidence_range": "0.4-0.6",
+          "count": 2111,
+          "mean_confidence": 0.4999,
+          "accuracy": 0.5495
+        },
+        {
+          "confidence_range": "0.6-0.8",
+          "count": 676,
+          "mean_confidence": 0.6848,
+          "accuracy": 0.7456
+        },
+        {
+          "confidence_range": "0.8-1.0",
+          "count": 35,
+          "mean_confidence": 0.8386,
+          "accuracy": 0.9143
+        }
+      ]
+    },
+    "split": "validation"
+  },
+  "test": {
+    "rows": 2925,
+    "vehicles": 440,
+    "risk_distribution": {
+      "low": 1831,
+      "medium": 812,
+      "high": 282
+    },
+    "classification": {
+      "accuracy": 0.5976,
+      "precision_macro": 0.48,
+      "recall_macro": 0.4904,
+      "f1_macro": 0.4826,
+      "per_class": {
+        "low": {
+          "precision": 0.7712700369913686,
+          "recall": 0.6832332058984162,
+          "f1-score": 0.7245873153779322,
+          "support": 1831.0
+        },
+        "medium": {
+          "precision": 0.42439516129032256,
+          "recall": 0.5184729064039408,
+          "f1-score": 0.46674057649667405,
+          "support": 812.0
+        },
+        "high": {
+          "precision": 0.24437299035369775,
+          "recall": 0.2695035460992908,
+          "f1-score": 0.2563237774030354,
+          "support": 282.0
+        },
+        "accuracy": 0.5976068376068376,
+        "macro avg": {
+          "precision": 0.4800127295451297,
+          "recall": 0.4904032194672159,
+          "f1-score": 0.4825505564258805,
+          "support": 2925.0
+        },
+        "weighted avg": {
+          "precision": 0.6241769203345917,
+          "recall": 0.5976068376068376,
+          "f1-score": 0.6078618898461364,
+          "support": 2925.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1251,
+          459,
+          121
+        ],
+        [
+          277,
+          421,
+          114
+        ],
+        [
+          94,
+          112,
+          76
+        ]
+      ]
+    },
+    "remaining_km_regression": {
+      "mae": 7060.65,
+      "rmse": 11693.42,
+      "r2": 0.2274
+    },
+    "predictions": [
+      {
+        "vehicle_id": "00a151f6ca8fe2fe654e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 18239,
+        "predicted_remaining_km": 16064
+      },
+      {
+        "vehicle_id": "00a151f6ca8fe2fe654e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 16975,
+        "predicted_remaining_km": 16680
+      },
+      {
+        "vehicle_id": "00a151f6ca8fe2fe654e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 11364,
+        "predicted_remaining_km": 15147
+      },
+      {
+        "vehicle_id": "00a151f6ca8fe2fe654e",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 8375,
+        "predicted_remaining_km": 13697
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2577,
+        "predicted_remaining_km": 3116
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2456,
+        "predicted_remaining_km": 4352
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3772,
+        "predicted_remaining_km": 3129
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 212,
+        "predicted_remaining_km": 3818
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 16127,
+        "predicted_remaining_km": 597
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 21104,
+        "predicted_remaining_km": 20865
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 5882,
+        "predicted_remaining_km": 9403
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 2269,
+        "predicted_remaining_km": 6978
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 4229,
+        "predicted_remaining_km": 3778
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 2910,
+        "predicted_remaining_km": 3133
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 1016,
+        "predicted_remaining_km": 3205
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1490,
+        "predicted_remaining_km": 2310
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1635,
+        "predicted_remaining_km": 1973
+      },
+      {
+        "vehicle_id": "017d3a1226ad1b482995",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 2631,
+        "predicted_remaining_km": 1845
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 11917,
+        "predicted_remaining_km": 14395
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2767,
+        "predicted_remaining_km": 8139
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3455,
+        "predicted_remaining_km": 7313
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1754,
+        "predicted_remaining_km": 17930
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2472,
+        "predicted_remaining_km": 3071
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1743,
+        "predicted_remaining_km": 4634
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 5908,
+        "predicted_remaining_km": 3019
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3780,
+        "predicted_remaining_km": 7997
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 5850,
+        "predicted_remaining_km": 10771
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 42572,
+        "predicted_remaining_km": 5704
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 2741,
+        "predicted_remaining_km": 14849
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 1347,
+        "predicted_remaining_km": 4519
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 1567,
+        "predicted_remaining_km": 2618
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 9515,
+        "predicted_remaining_km": 2888
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1218,
+        "predicted_remaining_km": 10209
+      },
+      {
+        "vehicle_id": "02265771607b8bc1373e",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 1384,
+        "predicted_remaining_km": 1657
+      },
+      {
+        "vehicle_id": "023572f46d7d5b1e34c2",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 12125,
+        "predicted_remaining_km": 12087
+      },
+      {
+        "vehicle_id": "023572f46d7d5b1e34c2",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 25941,
+        "predicted_remaining_km": 13998
+      },
+      {
+        "vehicle_id": "023572f46d7d5b1e34c2",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 14996,
+        "predicted_remaining_km": 14243
+      },
+      {
+        "vehicle_id": "02882f796de0bb23a246",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 36291,
+        "predicted_remaining_km": 12398
+      },
+      {
+        "vehicle_id": "02882f796de0bb23a246",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 26334,
+        "predicted_remaining_km": 28486
+      },
+      {
+        "vehicle_id": "02882f796de0bb23a246",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 25419,
+        "predicted_remaining_km": 26374
+      },
+      {
+        "vehicle_id": "02882f796de0bb23a246",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 25969,
+        "predicted_remaining_km": 24967
+      },
+      {
+        "vehicle_id": "02882f796de0bb23a246",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 17146,
+        "predicted_remaining_km": 23429
+      },
+      {
+        "vehicle_id": "035d241f340d3931aab8",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 55,
+        "predicted_remaining_km": 12060
+      },
+      {
+        "vehicle_id": "035d241f340d3931aab8",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 23120,
+        "predicted_remaining_km": 6170
+      },
+      {
+        "vehicle_id": "035d241f340d3931aab8",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 15987,
+        "predicted_remaining_km": 15165
+      },
+      {
+        "vehicle_id": "035d241f340d3931aab8",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 3050,
+        "predicted_remaining_km": 14826
+      },
+      {
+        "vehicle_id": "035d241f340d3931aab8",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 113979,
+        "predicted_remaining_km": 9588
+      },
+      {
+        "vehicle_id": "035d241f340d3931aab8",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 66103,
+        "predicted_remaining_km": 6206
+      },
+      {
+        "vehicle_id": "035d241f340d3931aab8",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 11221,
+        "predicted_remaining_km": 14885
+      },
+      {
+        "vehicle_id": "035d241f340d3931aab8",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 7472,
+        "predicted_remaining_km": 12322
+      },
+      {
+        "vehicle_id": "035d241f340d3931aab8",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 8499,
+        "predicted_remaining_km": 5747
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 9125,
+        "predicted_remaining_km": 9405
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 8797,
+        "predicted_remaining_km": 9649
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 8647,
+        "predicted_remaining_km": 8730
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 7992,
+        "predicted_remaining_km": 9806
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 7166,
+        "predicted_remaining_km": 7479
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 5597,
+        "predicted_remaining_km": 10971
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 4515,
+        "predicted_remaining_km": 4507
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 13138,
+        "predicted_remaining_km": 6930
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 7318,
+        "predicted_remaining_km": 14620
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9423,
+        "predicted_remaining_km": 11141
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 23436,
+        "predicted_remaining_km": 10947
+      },
+      {
+        "vehicle_id": "0366ad762502137716b6",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 9270,
+        "predicted_remaining_km": 9130
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 7909,
+        "predicted_remaining_km": 7149
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 4989,
+        "predicted_remaining_km": 9588
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 8895,
+        "predicted_remaining_km": 21996
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 11738,
+        "predicted_remaining_km": 12008
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 4828,
+        "predicted_remaining_km": 12002
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 1923,
+        "predicted_remaining_km": 8561
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 261,
+        "predicted_remaining_km": 24635
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 6033,
+        "predicted_remaining_km": 3058
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 11438,
+        "predicted_remaining_km": 9662
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 16721,
+        "predicted_remaining_km": 11861
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 13024,
+        "predicted_remaining_km": 14337
+      },
+      {
+        "vehicle_id": "038c3c4e4cf0edd4a686",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 10426,
+        "predicted_remaining_km": 10382
+      },
+      {
+        "vehicle_id": "0391cff104a98f39f95b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 7714,
+        "predicted_remaining_km": 4959
+      },
+      {
+        "vehicle_id": "0391cff104a98f39f95b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 4362,
+        "predicted_remaining_km": 7896
+      },
+      {
+        "vehicle_id": "0391cff104a98f39f95b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 14517,
+        "predicted_remaining_km": 8078
+      },
+      {
+        "vehicle_id": "0391cff104a98f39f95b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 2483,
+        "predicted_remaining_km": 7218
+      },
+      {
+        "vehicle_id": "03d1ceda3ec289d68b1b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 20842,
+        "predicted_remaining_km": 11008
+      },
+      {
+        "vehicle_id": "03d1ceda3ec289d68b1b",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 48316,
+        "predicted_remaining_km": 17275
+      },
+      {
+        "vehicle_id": "03df4aa71718054c797a",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 6707,
+        "predicted_remaining_km": 18642
+      },
+      {
+        "vehicle_id": "03df4aa71718054c797a",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 7211,
+        "predicted_remaining_km": 7078
+      },
+      {
+        "vehicle_id": "03df4aa71718054c797a",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 9449,
+        "predicted_remaining_km": 8976
+      },
+      {
+        "vehicle_id": "03df4aa71718054c797a",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 5970,
+        "predicted_remaining_km": 9316
+      },
+      {
+        "vehicle_id": "03df4aa71718054c797a",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 19486,
+        "predicted_remaining_km": 10244
+      },
+      {
+        "vehicle_id": "03df4aa71718054c797a",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 22030,
+        "predicted_remaining_km": 52561
+      },
+      {
+        "vehicle_id": "03df4aa71718054c797a",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 19942,
+        "predicted_remaining_km": 58482
+      },
+      {
+        "vehicle_id": "048693801d2426f510eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 23485,
+        "predicted_remaining_km": 13731
+      },
+      {
+        "vehicle_id": "048693801d2426f510eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 27292,
+        "predicted_remaining_km": 27784
+      },
+      {
+        "vehicle_id": "048693801d2426f510eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 20921,
+        "predicted_remaining_km": 26238
+      },
+      {
+        "vehicle_id": "048693801d2426f510eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 16131,
+        "predicted_remaining_km": 9860
+      },
+      {
+        "vehicle_id": "048693801d2426f510eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 16389,
+        "predicted_remaining_km": 9567
+      },
+      {
+        "vehicle_id": "048693801d2426f510eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 17315,
+        "predicted_remaining_km": 8776
+      },
+      {
+        "vehicle_id": "048693801d2426f510eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 26137,
+        "predicted_remaining_km": 16918
+      },
+      {
+        "vehicle_id": "048693801d2426f510eb",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 14681,
+        "predicted_remaining_km": 13978
+      },
+      {
+        "vehicle_id": "048693801d2426f510eb",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 9101,
+        "predicted_remaining_km": 11295
+      },
+      {
+        "vehicle_id": "049425a71505fc2cfe68",
+        "actual_risk_level": "medium",
+        "predicted_risk_level": "low",
+        "actual_remaining_km": 78151,
+        "predicted_remaining_km": 16079
+      },
+      {
+        "vehicle_id": "049425a71505fc2cfe68",
+        "actual_risk_level": "high",
+        "predicted_risk_level": "medium",
+        "actual_remaining_km": 45100,
+        "predicted_remaining_km": 36471
+      },
+      {
+        "vehicle_id": "049425a71505fc2cfe68",
+        "actual_risk_level": "low",
+        "predicted_risk_level": "high",
+        "actual_remaining_km": 40041,
+        "predicted_remaining_km": 40387
+      }
+    ],
+    "calibration": {
+      "available": true,
+      "multiclass_brier_score": 0.5532,
+      "per_class": {
+        "low": {
+          "brier_score": 0.2484,
+          "mean_predicted_probability": 0.3979,
+          "observed_frequency": 0.626
+        },
+        "medium": {
+          "brier_score": 0.1847,
+          "mean_predicted_probability": 0.3332,
+          "observed_frequency": 0.2776
+        },
+        "high": {
+          "brier_score": 0.12,
+          "mean_predicted_probability": 0.269,
+          "observed_frequency": 0.0964
+        }
+      },
+      "confidence_bins": [
+        {
+          "confidence_range": "0.0-0.4",
+          "count": 129,
+          "mean_confidence": 0.3787,
+          "accuracy": 0.4186
+        },
+        {
+          "confidence_range": "0.4-0.6",
+          "count": 2182,
+          "mean_confidence": 0.4984,
+          "accuracy": 0.5344
+        },
+        {
+          "confidence_range": "0.6-0.8",
+          "count": 602,
+          "mean_confidence": 0.682,
+          "accuracy": 0.706
+        },
+        {
+          "confidence_range": "0.8-1.0",
+          "count": 12,
+          "mean_confidence": 0.8238,
+          "accuracy": 0.9167
+        }
+      ]
+    },
+    "split": "test"
+  },
+  "feature_importance": [
+    {
+      "feature": "previous_defect_count",
+      "importance_mean": 0.06939,
+      "importance_std": 0.001548
+    },
+    {
+      "feature": "previous_major_count",
+      "importance_mean": 0.011296,
+      "importance_std": 0.00191
+    },
+    {
+      "feature": "previous_advisory_count",
+      "importance_mean": 0.009436,
+      "importance_std": 0.003109
+    },
+    {
+      "feature": "model",
+      "importance_mean": 0.009182,
+      "importance_std": 0.00371
+    },
+    {
+      "feature": "mileage_km",
+      "importance_mean": 0.003765,
+      "importance_std": 0.006649
+    },
+    {
+      "feature": "make",
+      "importance_mean": 0.003137,
+      "importance_std": 0.002694
+    },
+    {
+      "feature": "repeated_defect_count",
+      "importance_mean": 8e-05,
+      "importance_std": 0.001173
+    },
+    {
+      "feature": "previous_mot_passed",
+      "importance_mean": 7.6e-05,
+      "importance_std": 0.000579
+    },
+    {
+      "feature": "previous_dangerous_count",
+      "importance_mean": -0.000265,
+      "importance_std": 0.000417
+    },
+    {
+      "feature": "annual_mileage_km",
+      "importance_mean": -0.001469,
+      "importance_std": 0.004651
+    },
+    {
+      "feature": "previous_minor_count",
+      "importance_mean": -0.001998,
+      "importance_std": 0.000715
+    },
+    {
+      "feature": "km_since_previous_mot",
+      "importance_mean": -0.003255,
+      "importance_std": 0.001255
+    },
+    {
+      "feature": "vehicle_age_years",
+      "importance_mean": -0.003644,
+      "importance_std": 0.006738
+    },
+    {
+      "feature": "engine_size_cc",
+      "importance_mean": -0.007228,
+      "importance_std": 0.002589
+    },
+    {
+      "feature": "days_since_previous_mot",
+      "importance_mean": -0.010688,
+      "importance_std": 0.001564
+    }
+  ],
+  "baseline_comparison": {
+    "available": true,
+    "baseline": {
+      "source": "ml/evaluation/metrics.json",
+      "model_version": "maintenance-risk-baseline-v0.3",
+      "selected_model": "logistic_regression",
+      "accuracy": 0.3333,
+      "precision_macro": 0.3571,
+      "recall_macro": 0.35,
+      "f1_macro": 0.3481
+    },
+    "current_f1_macro": 0.4826,
+    "baseline_f1_macro": 0.3481,
+    "f1_macro_delta": 0.1345
+  },
+  "recommendation": {
+    "decision": "no-go",
+    "summary": "Do not replace the current production model with this artifact yet; high-risk recall is limited at 0.2695."
+  }
+}
